@@ -1,0 +1,158 @@
+[0000.00s -> 0013.36s]  Estamos aqui na mesa, Bertuzzo, muito obrigado por nos receber aqui, acima de tudo, a gente fica muito feliz com essa oportunidade do MCTI estar aqui co-organizando esse evento com o Eldorado.
+[0013.36s -> 0027.44s]  Aqui, vocês sabem, nosso ponto focal André Rafael, que nos últimos dias tem dedicado praticamente sua vida a fazer isso aqui acontecer, e com muita alegria a gente chegou em sold out, ou seja, todas as vagas ocupadas.
+[0027.44s -> 0036.18s]  A ponta do meu celular está bombando de gente lá, Hugo, arruma uma vaga para mim, eu falei, cara, vamos ver se a gente bota as cadeiras lá, cadeira do lado, porque não está cabendo.
+[0036.18s -> 0049.18s]  Por que isso é tão importante? Porque isso coloca no centro do debate dois dos principais focos do que a gente tem hoje no Brasil a respeito do desenvolvimento da ciência, da tecnologia e da inovação.
+[0049.18s -> 0057.18s]  É claro que o Brasil passa por grandes dificuldades ao longo da sua história a respeito de acompanhar as grandes ondas tecnológicas.
+[0057.18s -> 0064.16s]  Vou falar disso daqui a pouco na nossa palestra, daqui umas duas, né, Sibeth? Daqui a pouquinho. Vou comentar um pouco mais sobre isso.
+[0064.84s -> 0072.72s]  Mas qual é a grande questão? A comunidade científica abraçou esses temas, HPC e IA.
+[0072.98s -> 0084.28s]  Então, acho que é um acerto muito grande esse momento que a gente coloca um evento desta magnitude, vendo amigos aqui do Brasil todo, gente que se empenhou em estar aqui para um evento que não é pequeno.
+[0084.68s -> 0086.72s]  O pessoal do setor privado está aqui, de ICTs, universidades.
+[0087.18s -> 0097.18s]  Governo. Então, a gente está trabalhando com todo o nosso ecossistema de ciência, tecnologia e inovação e todo mundo fez questão de estar aqui.
+[0097.18s -> 0101.18s]  A gente sabe como as agendas das pessoas são puxadas, são difíceis.
+[0101.18s -> 0103.18s]  Eu falava com a minha amiga Renata.
+[0103.18s -> 0109.18s]  A Renata, ela de vez em quando é agraciada com essas agendas super legais fora do Brasil, né, Renata?
+[0109.18s -> 0111.18s]  Ela vai para cinco, seis países em três, quatro dias, não é isso?
+[0111.18s -> 0116.18s]  O Matheus, semana, quinze dias atrás eu vim aqui visitar o Eldorado. Cadê o Matheus?
+[0116.18s -> 0116.84s]  Está lá porque está tendo...
+[0116.84s -> 0119.84s]  Ele está tendo a feira de Hanover, ele não pode estar aqui também, está resolvendo coisas.
+[0119.84s -> 0125.84s]  Então, a gente sabe como as agendas do nosso ecossistema, sobretudo dos gestores, é difícil.
+[0125.84s -> 0127.84s]  E mesmo assim está todo mundo aqui.
+[0127.84s -> 0132.84s]  Então, secretária Adriana, obrigado aqui por ter nos recebido mais uma vez aqui em Campinas.
+[0132.84s -> 0139.84s]  Obrigado aqui ao Bertuzzo que inicia essa nova escalada aí, né, depois desses anos todos que a gente teve aqui de parceria com o Sobol.
+[0139.84s -> 0144.84s]  O Eldorado continua parceiro do MCTI e o MCTI sempre fica muito tranquilo quando se trata de Eldorado.
+[0144.84s -> 0145.84s]  Que é um exemplo, é um farol para a gente.
+[0145.84s -> 0149.84s]  É um exemplo, é um farol para o desenvolvimento da ciência e da inovação no nosso país.
+[0149.84s -> 0154.84s]  Então, quando o André trouxe a proposta, ó, vamos fazer aqui com o Eldorado, vamos aqui fazer esse evento.
+[0154.84s -> 0156.84s]  Ele falou, é com o Eldorado? Então, a gente está tranquilo.
+[0156.84s -> 0161.84s]  Porque eu sei que a gente está andando aqui com amigos e parceiros, assim como a RNP que é MCTI.
+[0161.84s -> 0167.84s]  Então, a gente está andando aqui, SERPRO e a Prefeitura de Campinas que a gente sempre teve a tranquilidade de trabalhar em conjunto.
+[0167.84s -> 0170.84s]  Eu posso usar meu passaporte campineiro, né?
+[0170.84s -> 0173.84s]  Porque eu estudei, morei aqui em Campinas por oito anos.
+[0173.84s -> 0174.84s]  Estudei aqui do lado de lá.
+[0174.84s -> 0176.84s]  Umas ruazinhas para lá aqui na Unicamp.
+[0176.84s -> 0178.84s]  Até casei aqui em Campinas.
+[0178.84s -> 0183.84s]  Então, tenho todo o amor por essa cidade e é sempre uma alegria poder estar aqui.
+[0183.84s -> 0189.84s]  E o mais importante, gente, que eu acho que é com isso que eu quero concluir essa fala inicial, é a gente tentar entender o seguinte.
+[0189.84s -> 0192.84s]  O mundo, o Bertuzzi acabou de falar, o mundo mudou.
+[0192.84s -> 0196.84s]  Os consensos pós segunda guerra viraram pó.
+[0196.84s -> 0200.84s]  Hoje o mundo está se reorganizando do ponto de vista geopolítico.
+[0200.84s -> 0204.84s]  Mas o Brasil acordou de maneira muito rápida.
+[0204.84s -> 0209.84s]  Para entender que ou a gente pega, coloca a nossa soberania debaixo do braço,
+[0209.84s -> 0214.84s]  a gente percebe a importância do nosso país enquanto desenvolvedor de tecnologia,
+[0214.84s -> 0217.84s]  como um país top 10 de PIB mundial.
+[0217.84s -> 0221.84s]  E o ecossistema de ciência e tecnologia que envolve ICTs, universidades, setor privado,
+[0221.84s -> 0226.84s]  todas as leis e todos os regimentos que a gente foi criando ao longo dos anos.
+[0226.84s -> 0230.84s]  Para deixar esse setor pujante, a gente não pode perder essa oportunidade.
+[0230.84s -> 0233.84s]  O Brasil, ou a gente se posiciona agora,
+[0233.84s -> 0236.84s]  ou a gente dá o tiro de que a gente tem que correr,
+[0236.84s -> 0239.84s]  ou a gente vai perder mais uma onda tecnológica.
+[0239.84s -> 0243.84s]  E nós já sabemos qual é o futuro de quando a gente perde essas ondas.
+[0243.84s -> 0248.84s]  É neocolonialismo, colonialismo tecnológico,
+[0248.84s -> 0251.84s]  de modo que a gente fica dependente eternamente.
+[0251.84s -> 0256.84s]  E como esses consensos pós segunda guerra meio que acabaram,
+[0256.84s -> 0259.84s]  a gente pode afirmar sem medo de errar.
+[0259.84s -> 0262.84s]  Amanhã, com qualquer probleminha geopolítico,
+[0262.84s -> 0264.84s]  os países de quem a gente depende podem falar
+[0264.84s -> 0266.84s]  não, aperta o botãozinho aí e desliga.
+[0266.84s -> 0269.84s]  Desliga a internet no Brasil, aí é problema com a Renata.
+[0269.84s -> 0272.84s]  Desliga a Microsoft, aí pode.
+[0272.84s -> 0274.84s]  Como é que faz?
+[0274.84s -> 0277.84s]  Se a gente não tiver Windows, cara, não sai um avião do chão.
+[0277.84s -> 0279.84s]  É disso que nós estamos falando.
+[0279.84s -> 0283.84s]  Então, em HPC, a gente já está fazendo, vou falar sobre isso,
+[0283.84s -> 0287.84s]  supercomputador, Senapads, que a gente colocou debaixo do braço aqui também,
+[0287.84s -> 0290.84s]  está reformulando toda a nossa política a respeito disso.
+[0290.84s -> 0294.84s]  E claro, IA, inteligência artificial, minha filha,
+[0294.84s -> 0297.84s]  passei um ano e pouquinho cuidando disso,
+[0297.84s -> 0300.84s]  agora boa parte do público aqui já deve saber
+[0300.84s -> 0302.84s]  que a gente está trocando de posições, eu e o Hamilton,
+[0302.84s -> 0305.84s]  só que não dá para botar o Hamilton numa fogueira dessa com uma semana.
+[0305.84s -> 0308.84s]  Da mesma forma que a lei de TICS, o Hamilton falou,
+[0308.84s -> 0310.84s]  não, vamos encerrar as agendas para você ir aprendendo um pouquinho,
+[0310.84s -> 0312.84s]  depois a gente se organiza.
+[0312.84s -> 0315.84s]  Mas por fim, gente, eu queria só agradecer imensamente, mais uma vez,
+[0315.84s -> 0318.84s]  todo o esforço que a comunidade fez para estar aqui,
+[0318.84s -> 0321.84s]  porque foi relativamente em cima da hora,
+[0321.84s -> 0324.84s]  e mesmo assim a gente consegue casa cheia,
+[0324.84s -> 0327.84s]  os principais atores do Brasil estão todos aqui,
+[0327.84s -> 0331.84s]  e eu fico muito feliz do ponto de vista do MCTI.
+[0331.84s -> 0334.84s]  Trago aqui o abraço ao secretário Henrique, que vai chegar aqui,
+[0334.84s -> 0339.84s]  ele vem no final da semana, que a gente teve que se reorganizar para as agendas.
+[0339.84s -> 0343.84s]  A gente está conseguindo mobilizar todo mundo,
+[0343.84s -> 0346.84s]  e todo mundo entendeu de uma forma muito rápida e muito concisa,
+[0346.84s -> 0349.84s]  de que a única solução para a nossa soberania
+[0349.84s -> 0352.84s]  e para o desenvolvimento da tecnologia e da inovação nacional
+[0352.84s -> 0356.84s]  é a gente trabalhar de forma conjunta, de forma unida,
+[0356.84s -> 0360.84s]  utilizando todos os instrumentos que a gente criou ao longo dos anos,
+[0360.84s -> 0362.84s]  e isso o Ministério de Ciência, Tecnologia e Inovação,
+[0362.84s -> 0364.84s]  sob a liderança da ministra Luciana Santos,
+[0364.84s -> 0367.84s]  vocês sabem, está com isso aqui debaixo do braço,
+[0367.84s -> 0369.84s]  porque isso para a gente é prioridade.
+[0369.84s -> 0373.84s]  Soberania, desenvolvimento, formação de pessoas,
+[0373.84s -> 0375.84s]  e o Brasil ocupando o seu espaço no mundo,
+[0375.84s -> 0378.84s]  como deve ser, como a décima economia,
+[0378.84s -> 0380.84s]  como um povo feliz, criativo,
+[0380.84s -> 0382.84s]  e esse ano tem Copa, a gente tem que ganhar o Exxon.
+[0382.84s -> 0384.84s]  Obrigado.
+[0384.84s -> 0387.84s]  Muito obrigado, Aldo Valadares.
+[0387.84s -> 0390.84s]  Passamos a palavra à Adriana Flosi,
+[0390.84s -> 0395.84s]  secretária de Desenvolvimento Econômico, Tecnologia e Inovação.
+[0395.84s -> 0397.84s]  Bom dia a todos.
+[0397.84s -> 0401.84s]  Quero primeiramente cumprimentar aqui o dono da casa,
+[0401.84s -> 0405.84s]  Bertuzzo, parabéns por estar recebendo esse fórum hoje,
+[0405.84s -> 0409.84s]  seu nome, cumprimentar aqui toda a sua equipe,
+[0409.84s -> 0412.84s]  posso deixar de cumprimentar o Sobol também,
+[0412.84s -> 0416.84s]  que esteve aqui liderando esse espaço por muitos anos,
+[0416.84s -> 0420.84s]  Hugo, em seu nome, Hugo Valadares,
+[0420.84s -> 0425.84s]  cumprimento aqui a todos que estão na abertura desse grande evento,
+[0425.84s -> 0428.84s]  e para nós de Campinas é uma satisfação enorme
+[0428.84s -> 0434.84s]  poder receber aqui o Fórum Brasileiro de IA e Computação de Alto Desempenho.
+[0435.84s -> 0440.84s]  Acho que muitos já estão sabendo, não posso deixar de falar,
+[0440.84s -> 0443.84s]  porque, enfim, como está publicado no GovBR,
+[0443.84s -> 0445.84s]  me sinto à vontade para poder dizer,
+[0445.84s -> 0450.84s]  mas Campinas está se candidatando, está recebendo o supercomputador,
+[0450.84s -> 0456.84s]  o HPC do PIBIA, e a gente tem se qualificado,
+[0456.84s -> 0460.84s]  temos mais de 70 cartas de apoio, inclusive a carta aqui do Eldorado também,
+[0460.84s -> 0464.84s]  de diversos institutos, de ministérios, de cidades,
+[0464.84s -> 0469.84s]  então a gente tem se preparado, a cidade, o prefeito
+[0469.84s -> 0473.84s]  e toda a equipe está muito empenhada nisso,
+[0473.84s -> 0478.84s]  a cidade inclusive se comprometendo a pagar a energia
+[0478.84s -> 0483.84s]  através da criação de um projeto de lei,
+[0483.84s -> 0487.84s]  de uma lei que vá permitir que a gente pague essa energia.
+[0487.84s -> 0491.84s]  A nossa proposta é que isso fique no CT Renato Archer,
+[0491.84s -> 0494.84s]  que é um espaço que é do governo,
+[0494.84s -> 0497.84s]  que é do governo federal, que é do ministério,
+[0497.84s -> 0499.84s]  e a gente está muito empenhado e empolgado
+[0499.84s -> 0501.84s]  para que isso possa acontecer também.
+[0501.84s -> 0505.84s]  A gente entende o tamanho da importância disso,
+[0505.84s -> 0508.84s]  considerando a soberania nacional,
+[0508.84s -> 0512.84s]  e o porquê Campinas se qualifica tão bem
+[0512.84s -> 0516.84s]  para estar recebendo esse supercomputador aqui,
+[0516.84s -> 0520.84s]  considerando todo o ecossistema,
+[0520.84s -> 0523.84s]  que é um ecossistema bastante maduro,
+[0523.84s -> 0528.84s]  e a gente tem se empenhado em diversas frentes aqui.
+[0528.84s -> 0534.84s]  Temos aí um movimento até liderado aqui pelo Eldorado,
+[0534.84s -> 0536.84s]  com outros parceiros,
+[0536.84s -> 0540.84s]  é a criação da gente ter aqui um polo de semicondutores
+[0540.84s -> 0542.84s]  do estado de São Paulo,
+[0542.84s -> 0545.84s]  e também queremos aqui a vinda da ministra,
+[0545.84s -> 0547.84s]  ou queremos ir para lá,
+[0547.84s -> 0550.84s]  para a gente fazer o lançamento oficial
+[0550.84s -> 0552.84s]  de uma organização nossa aqui,
+[0552.84s -> 0555.84s]  o Hub Nacional de Tecnologias Quânticas,
+[0555.84s -> 0558.84s]  que envolve diversos parceiros,
+[0558.84s -> 0561.84s]  diversos players entre universidades, os ICTs,
+[0561.84s -> 0564.84s]  então a gente tem levado algumas bandeiras
+[0564.84s -> 0567.84s]  para mostrar as potencialidades daquilo que a gente já tem.
+[0567.84s -> 0571.84s]  O poder público é só um organizador de tudo isso,
+[0571.84s -> 0575.84s]  e a gente tem um empenho muito grande
+[0575.84s -> 0578.84s]  através de todos os players aqui políticos,
+[0578.84s -> 0581.84s]  mas também da comunidade científica,
+[0581.84s -> 0583.84s]  que é extremamente relevante.
+[0583.84s -> 0585.84s]  Então, a gente está muito feliz
+[0585.84s -> 0588.84s]  dessa discussão estar sendo feita aqui na nossa cidade hoje.
+[0588.84s -> 0590.84s]  Sejam todos muito bem-vindos
+[0590.84s -> 0592.84s]  e desejo um excelente evento a todos.
+[0592.84s -> 0594.84s]  Muito obrigado.
+[0594.84s -> 0597.84s]  Muito obrigado, Adriana Flosi.
+[0597.84s -> 0599.84s]  Passamos a palavra à Wilma.

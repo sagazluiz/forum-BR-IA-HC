@@ -1,0 +1,1624 @@
+Quadrante_Estratégico,Entidade_Tratada,Volume Real
+Centros de Execução e HPC,SINAPAD,86
+Centros de Execução e HPC,INSTITUTO ELDORADO,76
+Centros de Execução e HPC,LNCC,52
+Centros de Execução e HPC,INPE,48
+Centros de Execução e HPC,CTI,19
+Centros de Execução e HPC,CNPEM (SIRIUS),18
+Centros de Execução e HPC,SANTOS DUMONT (HPC),18
+Centros de Execução e HPC,PORTO DIGITAL,5
+Centros de Execução e HPC,SENAI CIMATEC,4
+Centros de Execução e HPC,PARQUE TECNOLÓGICO,2
+Contexto Geopolítico e Regional,CHINA,45
+Contexto Geopolítico e Regional,CAMPINAS,35
+Contexto Geopolítico e Regional,AMAZÔNIA,27
+Contexto Geopolítico e Regional,PIAUÍ,26
+Contexto Geopolítico e Regional,ESTADOS UNIDOS,24
+Contexto Geopolítico e Regional,EUROPA,17
+Contexto Geopolítico e Regional,PARANÁ,17
+Contexto Geopolítico e Regional,BRASÍLIA,15
+Contexto Geopolítico e Regional,SÃO PAULO,15
+Contexto Geopolítico e Regional,RECIFE,12
+Contexto Geopolítico e Regional,RIO DE JANEIRO,12
+Contexto Geopolítico e Regional,UNIÃO EUROPEIA,12
+Contexto Geopolítico e Regional,DISTRITO FEDERAL,10
+Contexto Geopolítico e Regional,NORDESTE,6
+Contexto Geopolítico e Regional,PERNAMBUCO,6
+Contexto Geopolítico e Regional,RIO GRANDE DO SUL,6
+Contexto Geopolítico e Regional,GOIÁS,3
+Infraestrutura e Tecnologia,LLM,47
+Infraestrutura e Tecnologia,AMD,46
+Infraestrutura e Tecnologia,NVIDIA,40
+Infraestrutura e Tecnologia,PBI,25
+Infraestrutura e Tecnologia,GPT / CHATGPT,13
+Infraestrutura e Tecnologia,RISC-V,11
+Infraestrutura e Tecnologia,GOOGLE,10
+Infraestrutura e Tecnologia,HUAWEI,9
+Infraestrutura e Tecnologia,NVIDIA B200 (BLACKWELL),7
+Infraestrutura e Tecnologia,OPENAI,7
+Infraestrutura e Tecnologia,MICROSOFT,5
+Infraestrutura e Tecnologia,GPUS,3
+Infraestrutura e Tecnologia,NPU,3
+Infraestrutura e Tecnologia,TPU,3
+Infraestrutura e Tecnologia,CLOUD,2
+Infraestrutura e Tecnologia,DATA CENTERS,2
+Infraestrutura e Tecnologia,A100,1
+Instituições e Fomento,MCTI,117
+Instituições e Fomento,RNP,49
+Instituições e Fomento,UNICAMP,42
+Instituições e Fomento,FINEP,34
+Instituições e Fomento,CNPQ,15
+Instituições e Fomento,FNDCT,15
+Instituições e Fomento,USP,14
+Instituições e Fomento,BNDES,12
+Instituições e Fomento,FAPESP,6
+Instituições e Fomento,CAPES,5
+Instituições e Fomento,UFRJ,1
+Outros / Não Classificados,ESTADO,73
+Outros / Não Classificados,AMÉRICA LATINA,16
+Outros / Não Classificados,NIS,15
+Outros / Não Classificados,TERRA,13
+Outros / Não Classificados,MGI,12
+Outros / Não Classificados,SERRATEC,12
+Outros / Não Classificados,RIO,11
+Outros / Não Classificados,SERPRO,11
+Outros / Não Classificados,WHATSAPP,11
+Outros / Não Classificados,ANP,10
+Outros / Não Classificados,BOSCH,10
+Outros / Não Classificados,CGE,10
+Outros / Não Classificados,MINISTÉRIO DA SAÚDE,10
+Outros / Não Classificados,MIT,10
+Outros / Não Classificados,REDATA,10
+Outros / Não Classificados,CESA,9
+Outros / Não Classificados,IAS,9
+Outros / Não Classificados,NB4,9
+Outros / Não Classificados,PBIA,9
+Outros / Não Classificados,BRASCOM,8
+Outros / Não Classificados,COMITÊ GESTOR,8
+Outros / Não Classificados,CPQD,8
+Outros / Não Classificados,DOURADO,8
+Outros / Não Classificados,FNEP,8
+Outros / Não Classificados,INTERNET,8
+Outros / Não Classificados,SERP,8
+Outros / Não Classificados,BIG TECH,7
+Outros / Não Classificados,CEPRO,7
+Outros / Não Classificados,CESPRO,7
+Outros / Não Classificados,CNP,7
+Outros / Não Classificados,CTS,7
+Outros / Não Classificados,HAMILTON,7
+Outros / Não Classificados,HARVARD,7
+Outros / Não Classificados,HPCIA,7
+Outros / Não Classificados,INPA,7
+Outros / Não Classificados,SESPRO,7
+Outros / Não Classificados,ÍNDIA,7
+Outros / Não Classificados,AI FACTORY,6
+Outros / Não Classificados,ANISTELA,6
+Outros / Não Classificados,BIG DATA,6
+Outros / Não Classificados,CENTRO DE GESTÃO E ESTUDOS ESTRATÉGICOS,6
+Outros / Não Classificados,CEREBRAS,6
+Outros / Não Classificados,CNPEN,6
+Outros / Não Classificados,DE CAMPINAS,6
+Outros / Não Classificados,EMBRAPI,6
+Outros / Não Classificados,ESTADO DE SÃO PAULO,6
+Outros / Não Classificados,INCEPTION,6
+Outros / Não Classificados,NASA,6
+Outros / Não Classificados,PEBIA,6
+Outros / Não Classificados,PHYSICAL AI,6
+Outros / Não Classificados,PIBIA,6
+Outros / Não Classificados,POSITIVO,6
+Outros / Não Classificados,SANTOS,6
+Outros / Não Classificados,SBC,6
+Outros / Não Classificados,SEMPES,6
+Outros / Não Classificados,UFRN,6
+Outros / Não Classificados,UNIVERSIDADE FEDERAL DE PERNAMBUCO,6
+Outros / Não Classificados,VIM,6
+Outros / Não Classificados,YOUTUBE,6
+Outros / Não Classificados,ALEMANHA,5
+Outros / Não Classificados,AMANDA,5
+Outros / Não Classificados,CIT DIGITAL,5
+Outros / Não Classificados,CONGRESSO,5
+Outros / Não Classificados,DEEP LEARNING,5
+Outros / Não Classificados,ELEA,5
+Outros / Não Classificados,GEMINI,5
+Outros / Não Classificados,MARITACA,5
+Outros / Não Classificados,MÉXICO,5
+Outros / Não Classificados,PETRÓPOLIS,5
+Outros / Não Classificados,SCALAC,5
+Outros / Não Classificados,SEMPS,5
+Outros / Não Classificados,SIBELI,5
+Outros / Não Classificados,SUÍÇA,5
+Outros / Não Classificados,UBER,5
+Outros / Não Classificados,URUGUAI,5
+Outros / Não Classificados,ALIANÇA ESTRATÉGICA,4
+Outros / Não Classificados,APPLE,4
+Outros / Não Classificados,AWS,4
+Outros / Não Classificados,BAHIA,4
+Outros / Não Classificados,BIOS,4
+Outros / Não Classificados,BLUEPRINT,4
+Outros / Não Classificados,CBPF,4
+Outros / Não Classificados,CEIA,4
+Outros / Não Classificados,CLARO,4
+Outros / Não Classificados,COSTA RICA,4
+Outros / Não Classificados,DATASUS,4
+Outros / Não Classificados,E-DIGITAL,4
+Outros / Não Classificados,ECOSISTEMAS REGIONAIS,4
+Outros / Não Classificados,EDGE COMPUTING,4
+Outros / Não Classificados,ESTADO BRASILEIRO,4
+Outros / Não Classificados,FIOCRUZ,4
+Outros / Não Classificados,GOVBR,4
+Outros / Não Classificados,IAI BRASIL,4
+Outros / Não Classificados,ICT,4
+Outros / Não Classificados,IMPA,4
+Outros / Não Classificados,INSPIRE,4
+Outros / Não Classificados,INTEL,4
+Outros / Não Classificados,ISS,4
+Outros / Não Classificados,ITA,4
+Outros / Não Classificados,LABORATÓRIO NACIONAL DE COMPUTAÇÃO CIENTÍFICA,4
+Outros / Não Classificados,LABRADOR,4
+Outros / Não Classificados,MANAUS,4
+Outros / Não Classificados,MARCELO,4
+Outros / Não Classificados,N-PAD,4
+Outros / Não Classificados,NATAL,4
+Outros / Não Classificados,NIMOTRON,4
+Outros / Não Classificados,NORTE,4
+Outros / Não Classificados,PES,4
+Outros / Não Classificados,PORTO ALEGRE,4
+Outros / Não Classificados,RNDS,4
+Outros / Não Classificados,SOBOL,4
+Outros / Não Classificados,TERRA CLASS,4
+Outros / Não Classificados,UFAO,4
+Outros / Não Classificados,ADRIANA,3
+Outros / Não Classificados,AI FOR SCIENCE,3
+Outros / Não Classificados,AMÉRICA,3
+Outros / Não Classificados,APA,3
+Outros / Não Classificados,ARGENTINA,3
+Outros / Não Classificados,AÉZIO,3
+Outros / Não Classificados,BBIA,3
+Outros / Não Classificados,BES,3
+Outros / Não Classificados,BIG TECHS,3
+Outros / Não Classificados,BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL E COMPUTAÇÃO DE ALTO DESEMPENHO,3
+Outros / Não Classificados,CACHOEIRA PAULISTA,3
+Outros / Não Classificados,CANADÁ,3
+Outros / Não Classificados,CASA CIVIL,3
+Outros / Não Classificados,CDP,3
+Outros / Não Classificados,CEIDIG,3
+Outros / Não Classificados,CEO,3
+Outros / Não Classificados,CERN,3
+Outros / Não Classificados,CERRADO,3
+Outros / Não Classificados,CLP,3
+Outros / Não Classificados,COMPUTAÇÃO DE ALTO DESEMPENHO,3
+Outros / Não Classificados,CORREIO,3
+Outros / Não Classificados,CPEC,3
+Outros / Não Classificados,DARPA,3
+Outros / Não Classificados,DATAPREV,3
+Outros / Não Classificados,DEEP TECH,3
+Outros / Não Classificados,DEEPSEQ,3
+Outros / Não Classificados,DEUS,3
+Outros / Não Classificados,DLI,3
+Outros / Não Classificados,ECA,3
+Outros / Não Classificados,EDGE AI,3
+Outros / Não Classificados,ENEM,3
+Outros / Não Classificados,ESTADO DE,3
+Outros / Não Classificados,FAP,3
+Outros / Não Classificados,FAPES,3
+Outros / Não Classificados,FAPS,3
+Outros / Não Classificados,FUNCAMP,3
+Outros / Não Classificados,G20,3
+Outros / Não Classificados,GANDRA,3
+Outros / Não Classificados,GOV,3
+Outros / Não Classificados,HANOVER,3
+Outros / Não Classificados,HPC,3
+Outros / Não Classificados,HPCS,3
+Outros / Não Classificados,IAR,3
+Outros / Não Classificados,ICTS,3
+Outros / Não Classificados,IDEA TERRA BRASIL,3
+Outros / Não Classificados,INSS,3
+Outros / Não Classificados,INSTITUTO,3
+Outros / Não Classificados,JAPÃO,3
+Outros / Não Classificados,JÚPITER,3
+Outros / Não Classificados,LBA,3
+Outros / Não Classificados,LCC,3
+Outros / Não Classificados,LEANDRO,3
+Outros / Não Classificados,LOHAN,3
+Outros / Não Classificados,MAIS INOVAÇÃO BRASIL,3
+Outros / Não Classificados,MATHEUS,3
+Outros / Não Classificados,MEC,3
+Outros / Não Classificados,NCC,3
+Outros / Não Classificados,NEUROMIND,3
+Outros / Não Classificados,NITERÓI,3
+Outros / Não Classificados,ORION,3
+Outros / Não Classificados,PHDS,3
+Outros / Não Classificados,PLANO BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL,3
+Outros / Não Classificados,PREFEITURA DE CAMPINAS,3
+Outros / Não Classificados,PROJECT FINANCE,3
+Outros / Não Classificados,QR CODE,3
+Outros / Não Classificados,REDE FEDERADA,3
+Outros / Não Classificados,SAMSUMON,3
+Outros / Não Classificados,SERPO,3
+Outros / Não Classificados,SHELL,3
+Outros / Não Classificados,SISTEMA NACIONAL DE CIÊNCIA E TECNOLOGIA,3
+Outros / Não Classificados,TBI,3
+Outros / Não Classificados,TOP 500,3
+Outros / Não Classificados,UNESP,3
+Outros / Não Classificados,UNIFESP,3
+Outros / Não Classificados,UNIÃO,3
+Outros / Não Classificados,VALE DO SILÍCIO,3
+Outros / Não Classificados,ÓRION,3
+Outros / Não Classificados,ACESPRO,2
+Outros / Não Classificados,ADORADO,2
+Outros / Não Classificados,AGORA TEM ESPECIALISTAS,2
+Outros / Não Classificados,AGRO,2
+Outros / Não Classificados,ALEA DATA CENTERS,2
+Outros / Não Classificados,ALGUÉM,2
+Outros / Não Classificados,ALIANÇA,2
+Outros / Não Classificados,AMANHÃ,2
+Outros / Não Classificados,AMAZON,2
+Outros / Não Classificados,AMAZON FACE,2
+Outros / Não Classificados,AMV,2
+Outros / Não Classificados,ANEL,2
+Outros / Não Classificados,APRENDIZAGEM FEDERADA,2
+Outros / Não Classificados,ASSERTIA,2
+Outros / Não Classificados,ASSESS,2
+Outros / Não Classificados,BAURU,2
+Outros / Não Classificados,BENIN,2
+Outros / Não Classificados,BERTUZZI,2
+Outros / Não Classificados,BESS,2
+Outros / Não Classificados,BIOMAS BR,2
+Outros / Não Classificados,BOLSA FAMÍLIA,2
+Outros / Não Classificados,BOM,2
+Outros / Não Classificados,BORIM,2
+Outros / Não Classificados,BOSTON,2
+Outros / Não Classificados,BRICS,2
+Outros / Não Classificados,BULGÁRIA,2
+Outros / Não Classificados,CALIFÓRNIA,2
+Outros / Não Classificados,CARLA,2
+Outros / Não Classificados,CAVALEIROS DO APOCALIPSE,2
+Outros / Não Classificados,CENEPEN,2
+Outros / Não Classificados,CENTELHA,2
+Outros / Não Classificados,CENTRO DE OPERAÇÕES DE SEGURANÇA,2
+Outros / Não Classificados,CENTRO NACIONAL DE PROCESSAMENTO DE ALTO DESEMPENHO,2
+Outros / Não Classificados,CENTRO-OESTE,2
+Outros / Não Classificados,CERP,2
+Outros / Não Classificados,CERPRO,2
+Outros / Não Classificados,CETAD,2
+Outros / Não Classificados,CHILE,2
+Outros / Não Classificados,CISA,2
+Outros / Não Classificados,CISO,2
+Outros / Não Classificados,CIÊNCIA DA INFORMAÇÃO,2
+Outros / Não Classificados,CLEARSALE,2
+Outros / Não Classificados,CLOUD MYTHOS,2
+Outros / Não Classificados,CNAPAD,2
+Outros / Não Classificados,COFFEE BREAK,2
+Outros / Não Classificados,COLÔMBIA,2
+Outros / Não Classificados,COMISSÃO EUROPEIA,2
+Outros / Não Classificados,CONECTA CTI,2
+Outros / Não Classificados,CONSELHO,2
+Outros / Não Classificados,CONSTITUIÇÃO,2
+Outros / Não Classificados,COP,2
+Outros / Não Classificados,COPILOT,2
+Outros / Não Classificados,COVID,2
+Outros / Não Classificados,CPTEC,2
+Outros / Não Classificados,CPTEM,2
+Outros / Não Classificados,CRISTINA,2
+Outros / Não Classificados,DDOS,2
+Outros / Não Classificados,DECATHLON,2
+Outros / Não Classificados,DEEP TECHS,2
+Outros / Não Classificados,DEEPMIND,2
+Outros / Não Classificados,DELOITTE,2
+Outros / Não Classificados,DESCOBERTA CIENTÍFICA,2
+Outros / Não Classificados,DR. PAULO,2
+Outros / Não Classificados,EBIIA,2
+Outros / Não Classificados,ELEIA,2
+Outros / Não Classificados,EMBAIXADOR,2
+Outros / Não Classificados,EMBRAPA,2
+Outros / Não Classificados,EMPATEC,2
+Outros / Não Classificados,EMPRESA NACIONAL DE INTELIGÊNCIA,2
+Outros / Não Classificados,ENTERPRISE,2
+Outros / Não Classificados,EPT,2
+Outros / Não Classificados,EQUINOR,2
+Outros / Não Classificados,ESCOLA PAULISTA,2
+Outros / Não Classificados,ESTADO DO PARANÁ,2
+Outros / Não Classificados,ESTADOS,2
+Outros / Não Classificados,ESTRATÉGIA BRASILEIRA DE TRANSFORMAÇÃO DIGITAL,2
+Outros / Não Classificados,ESTUDO DO CORAÇÃO,2
+Outros / Não Classificados,ESTÔNIA,2
+Outros / Não Classificados,EURO HPC,2
+Outros / Não Classificados,FACULDADE DE ENGENHARIA QUÍMICA,2
+Outros / Não Classificados,FERRARI,2
+Outros / Não Classificados,FGV,2
+Outros / Não Classificados,FISA,2
+Outros / Não Classificados,FITEC,2
+Outros / Não Classificados,FORTALEZA,2
+Outros / Não Classificados,FP16,2
+Outros / Não Classificados,FP64,2
+Outros / Não Classificados,FRANÇA,2
+Outros / Não Classificados,FRONTEIRA TECNOLÓGICA,2
+Outros / Não Classificados,FUL,2
+Outros / Não Classificados,FUNTEL,2
+Outros / Não Classificados,FÓRUM BRASILEIRO DE AI,2
+Outros / Não Classificados,FÓRUM BRASILEIRO DE IA E COMPUTAÇÃO DE ALTO DESEMPENHO,2
+Outros / Não Classificados,FÓRUM BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL E COMPUTAÇÃO AVANÇADA,2
+Outros / Não Classificados,GEFORCE,2
+Outros / Não Classificados,GIS,2
+Outros / Não Classificados,GITHUB,2
+Outros / Não Classificados,GIZ,2
+Outros / Não Classificados,GNN,2
+Outros / Não Classificados,GOIÂNIA,2
+Outros / Não Classificados,GOVERNO DIGITAL E TECNOLOGIA DA INFORMAÇÃO,2
+Outros / Não Classificados,HACK AND PLAY,2
+Outros / Não Classificados,HOSPITAL ALBERT EINSTEIN,2
+Outros / Não Classificados,HPCA,2
+Outros / Não Classificados,HUB DE INOVAÇÃO,2
+Outros / Não Classificados,HUB NACIONAL DE TECNOLOGIAS QUÂNTICAS,2
+Outros / Não Classificados,HYPERSCALERS,2
+Outros / Não Classificados,IA BRASIL,2
+Outros / Não Classificados,IA360,2
+Outros / Não Classificados,IAC,2
+Outros / Não Classificados,IAI,2
+Outros / Não Classificados,IAPA DESCOBERTA CIENTÍFICA,2
+Outros / Não Classificados,IBAMA,2
+Outros / Não Classificados,IBM,2
+Outros / Não Classificados,IFACTOR,2
+Outros / Não Classificados,ILON,2
+Outros / Não Classificados,INATEL,2
+Outros / Não Classificados,INCOL,2
+Outros / Não Classificados,INCOR,2
+Outros / Não Classificados,INEP,2
+Outros / Não Classificados,INFORMAÇÃO E SAÚDE DIGITAL DO MINISTÉRIO DA SAÚDE,2
+Outros / Não Classificados,INFRAESTRUTURA NACIONAL DE DADOS,2
+Outros / Não Classificados,INGLATERRA,2
+Outros / Não Classificados,INOVAÇÃO,2
+Outros / Não Classificados,INSPIR,2
+Outros / Não Classificados,INSTITUTO DE PESQUISA,2
+Outros / Não Classificados,INSTITUTO METRÓPOLO DIGITAL,2
+Outros / Não Classificados,INSTITUTO NACIONAL DE PESQUISA DA AMAZÔNIA,2
+Outros / Não Classificados,INSTITUTO NACIONAL DE PESQUISAS ESPACIAIS,2
+Outros / Não Classificados,INTERNET DAS COISAS,2
+Outros / Não Classificados,INVESALHOS,2
+Outros / Não Classificados,IOLO,2
+Outros / Não Classificados,IOT,2
+Outros / Não Classificados,IPS,2
+Outros / Não Classificados,ISO 3,2
+Outros / Não Classificados,JIA,2
+Outros / Não Classificados,JOBS,2
+Outros / Não Classificados,JUREMA,2
+Outros / Não Classificados,KPC,2
+Outros / Não Classificados,LENOVO,2
+Outros / Não Classificados,LLN,2
+Outros / Não Classificados,MACHINE LEARNING,2
+Outros / Não Classificados,MAITAKA,2
+Outros / Não Classificados,MARAVALE,2
+Outros / Não Classificados,MARCOS,2
+Outros / Não Classificados,MARITACA IA,2
+Outros / Não Classificados,MEDIETA,2
+Outros / Não Classificados,MERCADO LIVRE,2
+Outros / Não Classificados,META,2
+Outros / Não Classificados,MINISTÉRIO DA EDUCAÇÃO,2
+Outros / Não Classificados,MINISTÉRIO DA FAZENDA,2
+Outros / Não Classificados,MRE,2
+Outros / Não Classificados,MULTIPLICIDADES,2
+Outros / Não Classificados,NANO IA,2
+Outros / Não Classificados,NEO CLOUD,2
+Outros / Não Classificados,NIM,2
+Outros / Não Classificados,NIMS,2
+Outros / Não Classificados,NIÓBIO,2
+Outros / Não Classificados,OBSERVATÓRIO DE TECNOLOGIAS DIGITAIS,2
+Outros / Não Classificados,ONS,2
+Outros / Não Classificados,P-TECH,2
+Outros / Não Classificados,PARQUE TECNOLÓGICO DE SANTOS,2
+Outros / Não Classificados,PDF,2
+Outros / Não Classificados,PEDMEA,2
+Outros / Não Classificados,PIX,2
+Outros / Não Classificados,PNI,2
+Outros / Não Classificados,POWERPOINT,2
+Outros / Não Classificados,PRINCETON,2
+Outros / Não Classificados,PRODES,2
+Outros / Não Classificados,PROGRAMA NACIONAL DO LIVRO DIDÁTICO,2
+Outros / Não Classificados,PRONTO,2
+Outros / Não Classificados,PUC,2
+Outros / Não Classificados,PUTNIK,2
+Outros / Não Classificados,PYTHON,2
+Outros / Não Classificados,RABELO,2
+Outros / Não Classificados,RIO GRANDE DO NORTE,2
+Outros / Não Classificados,RSTUDIO,2
+Outros / Não Classificados,SAMU,2
+Outros / Não Classificados,SCRIBE,2
+Outros / Não Classificados,SEGURANÇA,2
+Outros / Não Classificados,SENADO,2
+Outros / Não Classificados,SENAI,2
+Outros / Não Classificados,SENTINEL-2,2
+Outros / Não Classificados,SHEARERS,2
+Outros / Não Classificados,SIDAX,2
+Outros / Não Classificados,SISTEMA NACIONAL,2
+Outros / Não Classificados,SIT DIGITAL,2
+Outros / Não Classificados,SOBERANIA,2
+Outros / Não Classificados,SOUTH BY SOUTHWEST,2
+Outros / Não Classificados,SRI,2
+Outros / Não Classificados,STANFORD,2
+Outros / Não Classificados,SUS,2
+Outros / Não Classificados,SUS DIGITAL,2
+Outros / Não Classificados,SUS DIGITAL GESTOR,2
+Outros / Não Classificados,SX3,2
+Outros / Não Classificados,SÃO SIMÃO,2
+Outros / Não Classificados,TCU,2
+Outros / Não Classificados,TELEBRÁS,2
+Outros / Não Classificados,TELECOM,2
+Outros / Não Classificados,TERA,2
+Outros / Não Classificados,TICS,2
+Outros / Não Classificados,TIKTOK,2
+Outros / Não Classificados,TIM,2
+Outros / Não Classificados,TIPPING POINT,2
+Outros / Não Classificados,TPUS,2
+Outros / Não Classificados,TRL,2
+Outros / Não Classificados,TRLS,2
+Outros / Não Classificados,TSE,2
+Outros / Não Classificados,UNB,2
+Outros / Não Classificados,UNIVERSIDADE DA LAGOA,2
+Outros / Não Classificados,UNIVERSIDADE DE TORONTO,2
+Outros / Não Classificados,UNIVERSIDADE FEDERAL DE GOIÁS,2
+Outros / Não Classificados,URGS,2
+Outros / Não Classificados,VENEZUELA,2
+Outros / Não Classificados,VERENA,2
+Outros / Não Classificados,VOCÊ,2
+Outros / Não Classificados,VOCÊS,2
+Outros / Não Classificados,VOX,2
+Outros / Não Classificados,YARA MACHADO,2
+Outros / Não Classificados,30B,1
+Outros / Não Classificados,3D ONDE,1
+Outros / Não Classificados,A FECHAR COM ISSO,1
+Outros / Não Classificados,A LU,1
+Outros / Não Classificados,A SIBELI,1
+Outros / Não Classificados,A-GENERATIVA,1
+Outros / Não Classificados,ABELO,1
+Outros / Não Classificados,ABINÊ,1
+Outros / Não Classificados,ACADEMIA BRASILEIRA DE CIÊNCIAS,1
+Outros / Não Classificados,ACADEMIA DE CIÊNCIAS,1
+Outros / Não Classificados,ACADEMIA DE CIÊNCIAS E TECNOLOGIA DA INFORMAÇÃO,1
+Outros / Não Classificados,ACADEMIA DE CIÊNCIAS NA,1
+Outros / Não Classificados,ACORDO COM A SIBELI,1
+Outros / Não Classificados,ACORDO DE PARIS,1
+Outros / Não Classificados,ACPAC,1
+Outros / Não Classificados,ADELA,1
+Outros / Não Classificados,ADM,1
+Outros / Não Classificados,ADMS,1
+Outros / Não Classificados,ADSUS,1
+Outros / Não Classificados,ADVANCED ANALYTICS,1
+Outros / Não Classificados,AFAPEST,1
+Outros / Não Classificados,AGAFE,1
+Outros / Não Classificados,AGENTE FINEP,1
+Outros / Não Classificados,AGRO E CLIMA,1
+Outros / Não Classificados,AGÊNCIA NACIONAL DE SAÚDE,1
+Outros / Não Classificados,AHPC,1
+Outros / Não Classificados,AI BRASIL,1
+Outros / Não Classificados,AI FIRST,1
+Outros / Não Classificados,AI FOR DEVS,1
+Outros / Não Classificados,AI WORKFORCE,1
+Outros / Não Classificados,AIM,1
+Outros / Não Classificados,ALCOLUMBRE,1
+Outros / Não Classificados,ALDORADO,1
+Outros / Não Classificados,ALE,1
+Outros / Não Classificados,ALEA,1
+Outros / Não Classificados,ALFA,1
+Outros / Não Classificados,ALIANÇA ESTRATÉGICA E RELAÇÕES INTERNACIONAIS DA SECRETARIA DE INOVAÇÃO DO PARANÁ,1
+Outros / Não Classificados,ALIANÇA NACIONAL DE IA,1
+Outros / Não Classificados,ALIANÇA NACIONAL ESTRATÉGICA HPC-IA,1
+Outros / Não Classificados,ALIBABA,1
+Outros / Não Classificados,ALL CODE,1
+Outros / Não Classificados,ALLIANZ,1
+Outros / Não Classificados,ALPHA EVOLVE,1
+Outros / Não Classificados,ALPHAFOLD,1
+Outros / Não Classificados,ALPHAFOLD 3,1
+Outros / Não Classificados,ALTIGRÃ SOARES DA SILVA,1
+Outros / Não Classificados,ALÔ BOM,1
+Outros / Não Classificados,AMANDITA,1
+Outros / Não Classificados,AMAPÁ,1
+Outros / Não Classificados,AMAZONAS,1
+Outros / Não Classificados,AMAZÔNIA MERIDIONAL,1
+Outros / Não Classificados,ANCHIETA,1
+Outros / Não Classificados,ANCORA,1
+Outros / Não Classificados,ANDRADO,1
+Outros / Não Classificados,ANGRA,1
+Outros / Não Classificados,ANIPAD,1
+Outros / Não Classificados,ANISTELA DADE,1
+Outros / Não Classificados,ANPAD,1
+Outros / Não Classificados,ANS,1
+Outros / Não Classificados,ANTEL,1
+Outros / Não Classificados,ANTHROPIC E CHATPT,1
+Outros / Não Classificados,ANTIGUA,1
+Outros / Não Classificados,ANTROPIC,1
+Outros / Não Classificados,ANTROPICA,1
+Outros / Não Classificados,APACS,1
+Outros / Não Classificados,APBIA,1
+Outros / Não Classificados,APLAUSOS CONVIDAMOS,1
+Outros / Não Classificados,APLAUSOS MUITO,1
+Outros / Não Classificados,APPLE EI,1
+Outros / Não Classificados,ARCONI,1
+Outros / Não Classificados,ARGONI,1
+Outros / Não Classificados,ARPIA,1
+Outros / Não Classificados,ARTEMIS 2,1
+Outros / Não Classificados,ARÁBIA SAUDITA,1
+Outros / Não Classificados,AS PESSOAS,1
+Outros / Não Classificados,ASICS,1
+Outros / Não Classificados,ASSOCIAÇÃO BRASILEIRA,1
+Outros / Não Classificados,ASSOCIAÇÃO BRASILEIRA DE DATA CENTER,1
+Outros / Não Classificados,ASSOCIAÇÃO BRASILEIRA DE DATA CENTERS,1
+Outros / Não Classificados,ASSOCIAÇÃO DAS EMPRESAS BRASILEIRAS DE TECNOLOGIA DA INFORMAÇÃO,1
+Outros / Não Classificados,ATIVO...,1
+Outros / Não Classificados,ATLÂNTICO,1
+Outros / Não Classificados,ATLÂNTICO SUL,1
+Outros / Não Classificados,ATMOSFERA,1
+Outros / Não Classificados,ATO,1
+Outros / Não Classificados,ATO LBA,1
+Outros / Não Classificados,ATÉ AQUI,1
+Outros / Não Classificados,AVANÇA IA,1
+Outros / Não Classificados,AXT,1
+Outros / Não Classificados,B. ENTÃO,1
+Outros / Não Classificados,B2L,1
+Outros / Não Classificados,BACIA SOUTHWEST,1
+Outros / Não Classificados,BARÃO,1
+Outros / Não Classificados,BASM,1
+Outros / Não Classificados,BATOM INTELIGENTE,1
+Outros / Não Classificados,BELO HORIZONTE,1
+Outros / Não Classificados,BELÉM,1
+Outros / Não Classificados,BENTLEY,1
+Outros / Não Classificados,BERTUZZO,1
+Outros / Não Classificados,BESM,1
+Outros / Não Classificados,BETUSO,1
+Outros / Não Classificados,BID,1
+Outros / Não Classificados,BIOTIC,1
+Outros / Não Classificados,BLUEPRINTS,1
+Outros / Não Classificados,BOA,1
+Outros / Não Classificados,BOA TARDE,1
+Outros / Não Classificados,BOARD,1
+Outros / Não Classificados,BOLSA,1
+Outros / Não Classificados,BOLSA DE VALORES,1
+Outros / Não Classificados,BOOTCAMP,1
+Outros / Não Classificados,BOSCH REXHOLD CONTROL X.,1
+Outros / Não Classificados,BOTEQUIM,1
+Outros / Não Classificados,BR PHOTONICS,1
+Outros / Não Classificados,BRAIN,1
+Outros / Não Classificados,BRASIL OBRIGADA,1
+Outros / Não Classificados,BRASIL-ALEMANHA,1
+Outros / Não Classificados,BRASIL-CHINA,1
+Outros / Não Classificados,BRASIL.IA,1
+Outros / Não Classificados,BRASILIAN SYSTEM MODEL,1
+Outros / Não Classificados,BRASSIS,1
+Outros / Não Classificados,BRFAB,1
+Outros / Não Classificados,BRUM,1
+Outros / Não Classificados,BUILD.NVIDIA.COM,1
+Outros / Não Classificados,BURNOUT,1
+Outros / Não Classificados,BÉLGICA,1
+Outros / Não Classificados,C3SP,1
+Outros / Não Classificados,CACIFA,1
+Outros / Não Classificados,CADASTRO AMBIENTAL RURAL,1
+Outros / Não Classificados,CADASTRO ÚNICO,1
+Outros / Não Classificados,CAIARA,1
+Outros / Não Classificados,CAMPINAS INNOVATION WEEK,1
+Outros / Não Classificados,CANCÚN,1
+Outros / Não Classificados,CAPACIDADES DE IA,1
+Outros / Não Classificados,CAPUTINO,1
+Outros / Não Classificados,CAR,1
+Outros / Não Classificados,CARI DO LNCC,1
+Outros / Não Classificados,CARIBE,1
+Outros / Não Classificados,CARL CÁLCULO DE ALTO RENDIMENTO,1
+Outros / Não Classificados,CASAS BAHIA,1
+Outros / Não Classificados,CAT,1
+Outros / Não Classificados,CATALOG NACIONAL DE DADOS,1
+Outros / Não Classificados,CATALOGAÇÃO INTEROPERABILIDADE DE DADOS,1
+Outros / Não Classificados,CATÓLICA,1
+Outros / Não Classificados,CBFF,1
+Outros / Não Classificados,CE CENTROS NACIONAIS DE PROCESSAMENTO DE ALTO DESEMPENHO,1
+Outros / Não Classificados,CEA,1
+Outros / Não Classificados,CEIA ALI,1
+Outros / Não Classificados,CEMIP,1
+Outros / Não Classificados,CENAPADES,1
+Outros / Não Classificados,CENAPADS,1
+Outros / Não Classificados,CENTRO CEMOB,1
+Outros / Não Classificados,CENTRO DE COMPETÊNCIA EM CIBERSEGURANÇA,1
+Outros / Não Classificados,CENTRO DE COMPUTAÇÃO CIENTÍFICA DA UNICAMP,1
+Outros / Não Classificados,CENTRO DE COMPUTAÇÃO QUÂNTICA,1
+Outros / Não Classificados,CENTRO DE EXCELÊNCIA DE IA,1
+Outros / Não Classificados,CENTRO DE EXCELÊNCIA E INTELIGÊNCIA OFICIAL,1
+Outros / Não Classificados,CENTRO DE INOVAÇÃO DA USP,1
+Outros / Não Classificados,CENTRO DE PESQUISA,1
+Outros / Não Classificados,CENTRO DE PESQUISA APLICADA,1
+Outros / Não Classificados,CENTRO DE TECNOLOGIA DA INFORMAÇÃO,1
+Outros / Não Classificados,CENTRO DE TECNOLOGIA E SOCIEDADE DA FUNDAÇÃO GETÚLIO VARGAS,1
+Outros / Não Classificados,CENTRO NACIONAL DE PESQUISA,1
+Outros / Não Classificados,CENTRO NACIONAL DE PESQUISAS EM ENERGIA E MATERIAIS,1
+Outros / Não Classificados,CENTRO NACIONAL DE TRANSPARÊNCIA ALGORÍTMICA,1
+Outros / Não Classificados,CENTRO NACIONAL DE TRANSPARÊNCIA E ALGORITMOS,1
+Outros / Não Classificados,CENTRO PAULISTA DE TRANSIÇÃO ENERGÉTICA,1
+Outros / Não Classificados,CENTROS NACIONAIS DE DADOS,1
+Outros / Não Classificados,CEPA,1
+Outros / Não Classificados,CEPAL,1
+Outros / Não Classificados,CEPIL,1
+Outros / Não Classificados,CGI-BR,1
+Outros / Não Classificados,CGR,1
+Outros / Não Classificados,CGU,1
+Outros / Não Classificados,CHAIN OF THOUGHT,1
+Outros / Não Classificados,CHAMADO BIG,1
+Outros / Não Classificados,CHATPT,1
+Outros / Não Classificados,CHUNK,1
+Outros / Não Classificados,CIA,1
+Outros / Não Classificados,CIBERSEGURANÇA,1
+Outros / Não Classificados,CID,1
+Outros / Não Classificados,CIDADE DO RIO,1
+Outros / Não Classificados,CIDADÃO,1
+Outros / Não Classificados,CIDO,1
+Outros / Não Classificados,CIMATEC,1
+Outros / Não Classificados,CIMIS,1
+Outros / Não Classificados,CINAPAD,1
+Outros / Não Classificados,CIRES,1
+Outros / Não Classificados,CIT BRASIL,1
+Outros / Não Classificados,CITAR,1
+Outros / Não Classificados,CITIGITAL,1
+Outros / Não Classificados,CITIZEN DATA PLATFORM,1
+Outros / Não Classificados,CIÊNCIA DE DADOS PARA O BRASIL,1
+Outros / Não Classificados,CIÊNCIA E TECNOLOGIA DE CAMPINAS,1
+Outros / Não Classificados,CIÊNCIA E TECNOLOGIA DO,1
+Outros / Não Classificados,CIÊNCIA TECNOLOGIA E INOVAÇÃO DO RIO,1
+Outros / Não Classificados,CLC,1
+Outros / Não Classificados,CLIC,1
+Outros / Não Classificados,CLPS,1
+Outros / Não Classificados,CLT,1
+Outros / Não Classificados,CLTS,1
+Outros / Não Classificados,CMP,1
+Outros / Não Classificados,CNA,1
+Outros / Não Classificados,CNJ,1
+Outros / Não Classificados,CNPADS,1
+Outros / Não Classificados,CNPEI,1
+Outros / Não Classificados,CNPP,1
+Outros / Não Classificados,CNSIVA,1
+Outros / Não Classificados,COBERTURA,1
+Outros / Não Classificados,COITADO.,1
+Outros / Não Classificados,COMISSÃO ESPECIAL DE IA,1
+Outros / Não Classificados,COMITÊ INTERMINISTERIAL DA TRANSFORMAÇÃO DIGITAL,1
+Outros / Não Classificados,COMITÊ INTERMINISTERIAL DE TRANSFORMAÇÃO DIGITAL,1
+Outros / Não Classificados,COMO,1
+Outros / Não Classificados,COMPUTAÇÃO AVANÇADA,1
+Outros / Não Classificados,COMPUTAÇÃO AVANÇADA EM GRANDES INSTALAÇÕES CIENTÍFICAS,1
+Outros / Não Classificados,COMPUTER SCIENCE REVIEW,1
+Outros / Não Classificados,COMUNICAÇÕES,1
+Outros / Não Classificados,CONECTA IA,1
+Outros / Não Classificados,CONECTA RECIFE,1
+Outros / Não Classificados,CONEXÕES PARA A INOVAÇÃO,1
+Outros / Não Classificados,CONGRESSO BRASILEIRO DE IA DAQUI,1
+Outros / Não Classificados,CONSELHO DA SOCIEDADE BRASILEIRA DE COMPUTAÇÃO,1
+Outros / Não Classificados,CONSELHO DAS FAPS,1
+Outros / Não Classificados,CONSELHO DE TRANSFORMAÇÃO DIGITAL,1
+Outros / Não Classificados,CONSELHO DOS CALAC,1
+Outros / Não Classificados,CONSELHO MUNICIPAL DE CIÊNCIA E TECNOLOGIA,1
+Outros / Não Classificados,CONSTITUIÇÃO FEDERAL,1
+Outros / Não Classificados,CONTROLADORIA,1
+Outros / Não Classificados,COORDENADOR DE POLÍTICAS DE CIÊNCIA TECNOLOGIA E INOVAÇÃO DIGITAL DO MCTI,1
+Outros / Não Classificados,COORDENAÇÃO DE PÓS-GRADUAÇÃO,1
+Outros / Não Classificados,COPA,1
+Outros / Não Classificados,COPA DO MUNDO,1
+Outros / Não Classificados,COREIA DO NORTE,1
+Outros / Não Classificados,COREIA DO SUL,1
+Outros / Não Classificados,CORPO TÉCNICO,1
+Outros / Não Classificados,CORREIOS,1
+Outros / Não Classificados,CORRESPONDENTE,1
+Outros / Não Classificados,COTRIGUAÇU,1
+Outros / Não Classificados,CPF,1
+Outros / Não Classificados,CPSI,1
+Outros / Não Classificados,CRAY XD,1
+Outros / Não Classificados,CRISTO REDENTOR,1
+Outros / Não Classificados,CRMS,1
+Outros / Não Classificados,CROWN STRIKE,1
+Outros / Não Classificados,CRYSIS D2000,1
+Outros / Não Classificados,CT RENATO ARCHA,1
+Outros / Não Classificados,CULTURA E DEFESA,1
+Outros / Não Classificados,CURITIBA,1
+Outros / Não Classificados,CYBELE,1
+Outros / Não Classificados,CYBERSEGURANÇA,1
+Outros / Não Classificados,CÂMARA PARLAMENTAR DE CIÊNCIA E TECNOLOGIA,1
+Outros / Não Classificados,CÉSPORA,1
+Outros / Não Classificados,CÓDIGO FLORESTAL,1
+Outros / Não Classificados,DARK AI,1
+Outros / Não Classificados,DATA CHALLENGE INTERNACIONAL DE ASTROFÍSICA,1
+Outros / Não Classificados,DATA CUBE QUE,1
+Outros / Não Classificados,DATA LAKE,1
+Outros / Não Classificados,DATAPAY,1
+Outros / Não Classificados,DATASOURCE,1
+Outros / Não Classificados,DAY ONE EXPERIMENT,1
+Outros / Não Classificados,DAYA,1
+Outros / Não Classificados,DE DESENVOLVIMENTO,1
+Outros / Não Classificados,DE SÃO PAULO,1
+Outros / Não Classificados,DEEP LEARNING INSTITUTE,1
+Outros / Não Classificados,DEEP SEA,1
+Outros / Não Classificados,DEEP STREAM,1
+Outros / Não Classificados,DEEPSEEK,1
+Outros / Não Classificados,DEFENSE ADVANCED RESEARCH AGENCY,1
+Outros / Não Classificados,DEL VEZIER,1
+Outros / Não Classificados,DENG,1
+Outros / Não Classificados,DEPARTAMENTO DA DEFESA,1
+Outros / Não Classificados,DEPARTAMENTO DE CIÊNCIA E TECNOLOGIA E INOVAÇÃO DIGITAL DO MINISTÉRIO DA CIÊNCIA TECNOLOGIA E INOVAÇÃO,1
+Outros / Não Classificados,DEPARTAMENTO DE CIÊNCIA TECNOLOGIA E INOVAÇÃO DO MINISTÉRIO DIGITAL,1
+Outros / Não Classificados,DEPARTAMENTO DE COMPUTAÇÃO DA UNIVERSIDADE FEDERAL DO PIAUÍ,1
+Outros / Não Classificados,DEPARTAMENTO DE DADOS E INDICADORES DO MINISTÉRIO,1
+Outros / Não Classificados,DEPARTAMENTO DE DADOS E INDICADORES DO MINISTÉRIO DE CIÊNCIA E TECNOLOGIA,1
+Outros / Não Classificados,DEPARTAMENTO DE ENGENHARIA DE COMPUTAÇÃO E AUTOMAÇÃO DA UFRN.O,1
+Outros / Não Classificados,DEPARTAMENTO DE ENGENHARIA DE SISTEMAS ELETRÔNICOS DA ESCOLA POLITÉCNICA,1
+Outros / Não Classificados,DEPARTAMENTO DE INFORMÁTICA E SAÚDE DA UNIFESP,1
+Outros / Não Classificados,DEPARTAMENTO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DA FINEP,1
+Outros / Não Classificados,DEPARTAMENTO DE TECNOLOGIA E INOVAÇÃO,1
+Outros / Não Classificados,DESATUALIZADO,1
+Outros / Não Classificados,DESCOMODITIZAR,1
+Outros / Não Classificados,DESENVOLVIMENTO DE DISPOSITIVOS SUPERCONDUTORES,1
+Outros / Não Classificados,DESENVOLVIMENTO E INOVAÇÃO,1
+Outros / Não Classificados,DESENVOLVIMENTO ECONÔMICO TECNOLOGIA E INOVAÇÃO,1
+Outros / Não Classificados,DESENVOLVIMENTO ECONÔMICO TECNOLOGIA E INOVAÇÃO DE CAMPINAS,1
+Outros / Não Classificados,DETERRA,1
+Outros / Não Classificados,DEVOPS,1
+Outros / Não Classificados,DGX,1
+Outros / Não Classificados,DIGITAL,1
+Outros / Não Classificados,DIGITAL PROFISSIONAL,1
+Outros / Não Classificados,DIRECTOR OF THE CENTER OF INFORMATION,1
+Outros / Não Classificados,DIRETAMENTE,1
+Outros / Não Classificados,DIVISÃO DE OBSERVAÇÃO DA TERRA,1
+Outros / Não Classificados,DIÁRIO OFICIAL DA UNIÃO,1
+Outros / Não Classificados,DNS,1
+Outros / Não Classificados,DOCUSIGN,1
+Outros / Não Classificados,DOMAIN DISTRIBUTION LLMS,1
+Outros / Não Classificados,DOS,1
+Outros / Não Classificados,DOUTOR,1
+Outros / Não Classificados,DPC,1
+Outros / Não Classificados,DPU,1
+Outros / Não Classificados,DRIPSIC,1
+Outros / Não Classificados,DRIVETHRU,1
+Outros / Não Classificados,DUBAI,1
+Outros / Não Classificados,DUPLA,1
+Outros / Não Classificados,DUPLICAR,1
+Outros / Não Classificados,E AÍ A GENTE,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ                    E AÍ OBRIGADO,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E ASSIM E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ  E AÍ MUITO BEM SENHORAS E SENHORES,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ         E AÍ E AÍ MUITO BEM,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ                   MUITO,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ MUITO BOM DIA A TODOS,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ LEGENDA,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ LEGENDA,1
+Outros / Não Classificados,E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ MÚSICA E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ E AÍ,1
+Outros / Não Classificados,E AÍ EU VEJO LÁ QUE A GENTE,1
+Outros / Não Classificados,E EU NÃO VOU,1
+Outros / Não Classificados,E HÁ DUAS SEMANAS,1
+Outros / Não Classificados,E NÃO TIVESSE IMPACTO NA NOSSA REALIDADE SOCIAL,1
+Outros / Não Classificados,E ZURICH,1
+Outros / Não Classificados,E-BIA,1
+Outros / Não Classificados,E-BRASIL,1
+Outros / Não Classificados,EARLY WARNING FOR EARTH OBSERVATION DAY,1
+Outros / Não Classificados,EARTH ENGINE,1
+Outros / Não Classificados,EB190,1
+Outros / Não Classificados,ECC,1
+Outros / Não Classificados,ECOSISTEMA INSPIRE,1
+Outros / Não Classificados,ECOSISTEMA NACIONAL DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,ECT,1
+Outros / Não Classificados,ECTS,1
+Outros / Não Classificados,EDAS,1
+Outros / Não Classificados,EDITAL TECNOLOGIAS,1
+Outros / Não Classificados,EDUCAÇÃO E SERVIÇOS EM INTELIGÊNCIA ARTIFICIAL CONVIDAMOS,1
+Outros / Não Classificados,EDUGAME,1
+Outros / Não Classificados,EIOT,1
+Outros / Não Classificados,EIXO RIO-SÃO PAULO,1
+Outros / Não Classificados,EL SALVADOR,1
+Outros / Não Classificados,ELCOM,1
+Outros / Não Classificados,ELEA DATA CENTERS,1
+Outros / Não Classificados,ELISAZER,1
+Outros / Não Classificados,ELÁ,1
+Outros / Não Classificados,EMADINHO,1
+Outros / Não Classificados,EMIRADOS ATOS,1
+Outros / Não Classificados,EMIRADOS ÁRABES,1
+Outros / Não Classificados,EMR,1
+Outros / Não Classificados,ENAMED,1
+Outros / Não Classificados,ENAP,1
+Outros / Não Classificados,ENDEREÇO,1
+Outros / Não Classificados,ENGENHARIA ELÉTRICA,1
+Outros / Não Classificados,EQUADOR,1
+Outros / Não Classificados,ERNST  YOUNG,1
+Outros / Não Classificados,ESCALANDO GRANDES MODELOS NACIONAIS,1
+Outros / Não Classificados,ESCAVADOR,1
+Outros / Não Classificados,ESCOLA PAULISTA DE MEDICINA,1
+Outros / Não Classificados,ESCOLA SANTOS TOMÃO,1
+Outros / Não Classificados,ESTADO DE GOIÁS,1
+Outros / Não Classificados,ESTADO DO MINISTÉRIO DA GESTÃO E INOVAÇÃO,1
+Outros / Não Classificados,ESTADO DO PIAUÍ,1
+Outros / Não Classificados,ESTADOS-MEMBROS,1
+Outros / Não Classificados,ESTEE,1
+Outros / Não Classificados,ESTRATÉGIA E INOVAÇÃO DA POSITIVO TECNOLOGIA,1
+Outros / Não Classificados,ESTRATÉGIA NACIONAL DE DADOS,1
+Outros / Não Classificados,ESTRATÉGIA NACIONAL DE GOVERNO DIGITAL,1
+Outros / Não Classificados,ESTUDO CORAÇÃO,1
+Outros / Não Classificados,ESTÚDIO ELDORADO,1
+Outros / Não Classificados,EU GOSTARIA DE PEDIR A ATENÇÃO DOS PANELISTAS,1
+Outros / Não Classificados,EU JÁ TENHO MAIS DE 20 ACORDOS DE COOPERAÇÃO E NEGOCIAÇÃO.,1
+Outros / Não Classificados,EU NÃO SEI SE TODOS SABEM MAS A ADELE,1
+Outros / Não Classificados,EUROHPC,1
+Outros / Não Classificados,EVERTON,1
+Outros / Não Classificados,EXECUTIVO DE DADOS,1
+Outros / Não Classificados,EXPLICA.AI,1
+Outros / Não Classificados,EXTREME DESIGN,1
+Outros / Não Classificados,EXXON,1
+Outros / Não Classificados,EZTIC,1
+Outros / Não Classificados,FACEP DE RECIFE,1
+Outros / Não Classificados,FACTORY,1
+Outros / Não Classificados,FACULDADE DE CIÊNCIAS,1
+Outros / Não Classificados,FACULDADE DE ENGENHARIA ELÉTRICA,1
+Outros / Não Classificados,FAMILY OFFICES,1
+Outros / Não Classificados,FANTÁSTICO,1
+Outros / Não Classificados,FAQ,1
+Outros / Não Classificados,FARMÁCIA POPULAR,1
+Outros / Não Classificados,FATOR DO IMPACTO 1,1
+Outros / Não Classificados,FAZENDA,1
+Outros / Não Classificados,FEBRABAN,1
+Outros / Não Classificados,FEDERAL,1
+Outros / Não Classificados,FEDERAL DE GOIÁS,1
+Outros / Não Classificados,FEDERAL DO,1
+Outros / Não Classificados,FEDERAL DO ALAGOAS,1
+Outros / Não Classificados,FEDERAL DO CEARÁ,1
+Outros / Não Classificados,FEDERAL DO PIAUÍ,1
+Outros / Não Classificados,FEDERATED LEARNING,1
+Outros / Não Classificados,FEDERAÇÃO ACESPRO DO DISTRITO FEDERAL,1
+Outros / Não Classificados,FEDERAÇÃO CAFÉ ACADÊMICA,1
+Outros / Não Classificados,FEDERAÇÃO DE INSTITUIÇÕES,1
+Outros / Não Classificados,FEDERAÇÃO EUROPEIA,1
+Outros / Não Classificados,FIB,1
+Outros / Não Classificados,FIESP,1
+Outros / Não Classificados,FILA,1
+Outros / Não Classificados,FINEB,1
+Outros / Não Classificados,FIOCRUZ BAHIA,1
+Outros / Não Classificados,FIQUEM,1
+Outros / Não Classificados,FIREFOX,1
+Outros / Não Classificados,FMG,1
+Outros / Não Classificados,FOB,1
+Outros / Não Classificados,FOOD LOVER,1
+Outros / Não Classificados,FOODLOGGER,1
+Outros / Não Classificados,FORMAÇÃO DE RH,1
+Outros / Não Classificados,FP32,1
+Outros / Não Classificados,FPA,1
+Outros / Não Classificados,FPGS,1
+Outros / Não Classificados,FRANCA,1
+Outros / Não Classificados,FREEDOM IN A FRAMEWORK,1
+Outros / Não Classificados,FRG RFAJ,1
+Outros / Não Classificados,FRN,1
+Outros / Não Classificados,FRUIT,1
+Outros / Não Classificados,FUNASA,1
+Outros / Não Classificados,FUNDO AMAZÔNIA,1
+Outros / Não Classificados,FUNDO DE INVESTIMENTO E PARTICIPAÇÕES,1
+Outros / Não Classificados,FUNDO DE UNIVERSALIZAÇÃO DO SERVIÇO DE TELECOMUNICAÇÕES,1
+Outros / Não Classificados,FUNDO NACIONAL DO DESENVOLVIMENTO TECNOLÓGICO,1
+Outros / Não Classificados,FUSTE,1
+Outros / Não Classificados,FUTEBAL,1
+Outros / Não Classificados,FÓRMULA 1,1
+Outros / Não Classificados,FÓRUM BRASIL DE IA E COMPUTAÇÃO DE ALTO DESEMPENHO,1
+Outros / Não Classificados,FÓRUM BRASILEIRO,1
+Outros / Não Classificados,FÓRUM BRASILEIRO DE AR E,1
+Outros / Não Classificados,FÓRUM BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL E COMPUTAÇÃO,1
+Outros / Não Classificados,FÓRUM BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL E COMPUTAÇÃO DE ALTO DESEMPENHO,1
+Outros / Não Classificados,FÓRUM EUROPEU,1
+Outros / Não Classificados,FÓUM BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL E COMPUTAÇÃO DE ALTO DESEMPENHO,1
+Outros / Não Classificados,G25 MINI,1
+Outros / Não Classificados,GARTNER,1
+Outros / Não Classificados,GATES FOUNDATION,1
+Outros / Não Classificados,GEMENEI,1
+Outros / Não Classificados,GENERAL ELECTRIC,1
+Outros / Não Classificados,GENESIS MISSION,1
+Outros / Não Classificados,GENEXUS,1
+Outros / Não Classificados,GEOINFORMÁTICA,1
+Outros / Não Classificados,GERAMOS,1
+Outros / Não Classificados,GIGA METRÓPOLE,1
+Outros / Não Classificados,GIPTEX,1
+Outros / Não Classificados,GKL,1
+Outros / Não Classificados,GLOBOS,1
+Outros / Não Classificados,GOIABA,1
+Outros / Não Classificados,GOOGLE EARTH ENGINE,1
+Outros / Não Classificados,GOVERNO,1
+Outros / Não Classificados,GOVERNO ESTADUAL,1
+Outros / Não Classificados,GOVERNO FEDERAL,1
+Outros / Não Classificados,GPS,1
+Outros / Não Classificados,GPT-2,1
+Outros / Não Classificados,GRANDE DO NORTE,1
+Outros / Não Classificados,GRAÇAS A DEUS,1
+Outros / Não Classificados,GREEN,1
+Outros / Não Classificados,GRENADOS,1
+Outros / Não Classificados,GRENAL,1
+Outros / Não Classificados,GROC,1
+Outros / Não Classificados,GRUPO POSITIVO,1
+Outros / Não Classificados,GTC,1
+Outros / Não Classificados,GUAVIBR,1
+Outros / Não Classificados,GUERRA DAS MALVINAS,1
+Outros / Não Classificados,GUERRA DO IRÃ,1
+Outros / Não Classificados,GUERRA FRIA,1
+Outros / Não Classificados,GUGEL,1
+Outros / Não Classificados,GUIANA FRANCESA,1
+Outros / Não Classificados,GUINNESS,1
+Outros / Não Classificados,GÉVE,1
+Outros / Não Classificados,GÊNESIS,1
+Outros / Não Classificados,GÓES,1
+Outros / Não Classificados,HANNOVER,1
+Outros / Não Classificados,HARDWARE BR,1
+Outros / Não Classificados,HAU,1
+Outros / Não Classificados,HBM,1
+Outros / Não Classificados,HDS,1
+Outros / Não Classificados,HEMISFÉRIO SUL,1
+Outros / Não Classificados,HIGH PERFORMANCE AMD HARDWARE,1
+Outros / Não Classificados,HOLANDA,1
+Outros / Não Classificados,HOMEWORK,1
+Outros / Não Classificados,HORA DO JANTAR,1
+Outros / Não Classificados,HORIZONTE,1
+Outros / Não Classificados,HOSPITAL BOLDRINI,1
+Outros / Não Classificados,HOSPITAL DAS CLÍNICAS DA FÓRMULA MEDICINA DA USP,1
+Outros / Não Classificados,HOSPITAL DAS CLÍNICAS DA UNICAMP,1
+Outros / Não Classificados,HOSPITAL DAS CLÍNICAS DE PORTO ALEGRE,1
+Outros / Não Classificados,HOSPITAL DE CLÍNICAS,1
+Outros / Não Classificados,HOSPITAL DIGITAL,1
+Outros / Não Classificados,HOSPITAL ISRAELITA ALBERT EINSTEIN,1
+Outros / Não Classificados,HOW E,1
+Outros / Não Classificados,HPC IA,1
+Outros / Não Classificados,HPC INTENSO,1
+Outros / Não Classificados,HPC-IA,1
+Outros / Não Classificados,HUB DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,HUB DE INTELIGÊNCIA ARTIFICIAL E ARQUITETURA COGNITIVA,1
+Outros / Não Classificados,HUB DO PÁTIO,1
+Outros / Não Classificados,HUB INTERNACIONAL DE DESENVOLVIMENTO SUSTENTÁVEL,1
+Outros / Não Classificados,HUBSPOT,1
+Outros / Não Classificados,I I I I,1
+Outros / Não Classificados,IA 2025,1
+Outros / Não Classificados,IA AGÊNTICA,1
+Outros / Não Classificados,IA APLICADAS À MODELAGEM,1
+Outros / Não Classificados,IA DA MV,1
+Outros / Não Classificados,IA DO ALIBABA,1
+Outros / Não Classificados,IA E CYBER,1
+Outros / Não Classificados,IA FOR ALL,1
+Outros / Não Classificados,IA LLM,1
+Outros / Não Classificados,IA SOBERANO,1
+Outros / Não Classificados,IA SOZINHA A LLM SOZINHA,1
+Outros / Não Classificados,IAIC,1
+Outros / Não Classificados,IAPA,1
+Outros / Não Classificados,IAPA GOVERNO,1
+Outros / Não Classificados,IASP,1
+Outros / Não Classificados,IAT,1
+Outros / Não Classificados,IAÉTICA,1
+Outros / Não Classificados,IBIC,1
+Outros / Não Classificados,IC DA UNICAMP,1
+Outros / Não Classificados,ICLR,1
+Outros / Não Classificados,ICON IOT,1
+Outros / Não Classificados,ICP BRASIL,1
+Outros / Não Classificados,IDEA-TR,1
+Outros / Não Classificados,IDEIA BRASIL,1
+Outros / Não Classificados,IDEIA TERRA BRASIL,1
+Outros / Não Classificados,IDENTIFICAÇÃO,1
+Outros / Não Classificados,IDIS,1
+Outros / Não Classificados,IEC,1
+Outros / Não Classificados,IFACTORY,1
+Outros / Não Classificados,IFOOD MAGALU,1
+Outros / Não Classificados,IFOOD PROFUS,1
+Outros / Não Classificados,IFUD,1
+Outros / Não Classificados,ILHA DO FUDÃO,1
+Outros / Não Classificados,ILP,1
+Outros / Não Classificados,ILUM,1
+Outros / Não Classificados,ILÉA,1
+Outros / Não Classificados,IMAGENS,1
+Outros / Não Classificados,IMAGINA,1
+Outros / Não Classificados,IMPA-TEC NORDESTE,1
+Outros / Não Classificados,IMPACS,1
+Outros / Não Classificados,IMPATEC,1
+Outros / Não Classificados,INCA MINISTÉRIO DE DESENVOLVIMENTO AGRÁRIO,1
+Outros / Não Classificados,INCOGNIA,1
+Outros / Não Classificados,INCRA,1
+Outros / Não Classificados,INDO,1
+Outros / Não Classificados,INDUSTRIAR,1
+Outros / Não Classificados,INE,1
+Outros / Não Classificados,INFESTURA NACIONAL DE DADOS,1
+Outros / Não Classificados,INFRAESTRUTURA DIGITAL,1
+Outros / Não Classificados,INFRAESTRUTURA NACIONAL DE DADOS E EDUCAÇÃO,1
+Outros / Não Classificados,INMETRO,1
+Outros / Não Classificados,INOVA TERRA BRASIL,1
+Outros / Não Classificados,INOVAPE,1
+Outros / Não Classificados,INS,1
+Outros / Não Classificados,INSPIRA,1
+Outros / Não Classificados,INSTINCT,1
+Outros / Não Classificados,INSTINCT PCI EXPRESS,1
+Outros / Não Classificados,INSTITUTO AGRONÔMICO DE CAMPINAS,1
+Outros / Não Classificados,INSTITUTO ATLÂNTICO,1
+Outros / Não Classificados,INSTITUTO DE CIÊNCIA E TECNOLOGIAS,1
+Outros / Não Classificados,INSTITUTO DE MATEMÁTICA,1
+Outros / Não Classificados,INSTITUTO DE MATEMÁTICA E ESTATÍSTICA DA UNIVERSIDADE DE SÃO PAULO,1
+Outros / Não Classificados,INSTITUTO DE MATEMÁTICA PURO E APLICADO,1
+Outros / Não Classificados,INSTITUTO DE PESQUISA ZÉ,1
+Outros / Não Classificados,INSTITUTO DE STANFORD,1
+Outros / Não Classificados,INSTITUTO DE TECNOLOGIA DO PIAUÍ,1
+Outros / Não Classificados,INSTITUTO DOURADO,1
+Outros / Não Classificados,INSTITUTO DOUTORADO,1
+Outros / Não Classificados,INSTITUTO EA DOURADO,1
+Outros / Não Classificados,INSTITUTO ELDORADO BETO MACEDO,1
+Outros / Não Classificados,INSTITUTO ELDORADO CONVIDAMOS,1
+Outros / Não Classificados,INSTITUTO FEDERAL,1
+Outros / Não Classificados,INSTITUTO METRÓPIA DIGITAL,1
+Outros / Não Classificados,INSTITUTO NACIONAL DE CIÊNCIA E TECNOLOGIA,1
+Outros / Não Classificados,INSTITUTO NACIONAL DE TECNOLOGIA,1
+Outros / Não Classificados,INSTITUTO NACIONAL DE TRAUMATOLOGIA,1
+Outros / Não Classificados,INSTITUTO SENAI DE INOVAÇÃO,1
+Outros / Não Classificados,INSTITUTO TEODORO,1
+Outros / Não Classificados,INSTITUTOS SENAI DE INOVAÇÃO,1
+Outros / Não Classificados,INT,1
+Outros / Não Classificados,INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,INTELIGÊNCIA ARTIFICIAL E COMPUTAÇÃO AVANÇADA PARA A TRANSFORMAÇÃO DO SETOR ENERGÉTICO,1
+Outros / Não Classificados,INTELIGÊNCIA ARTIFICIAL E ECONOMIA DIGITAL CIÊNCIA TECNOLOGIA E INOVAÇÃO,1
+Outros / Não Classificados,INTELIGÊNCIA ARTIFICIAL PARA SERVIÇO PÚBLICO COM INOVAÇÃO E RESPONSABILIDADE ÉTICA,1
+Outros / Não Classificados,INTERCIDADES,1
+Outros / Não Classificados,INTERNET DO BRASIL,1
+Outros / Não Classificados,INVESALIUS,1
+Outros / Não Classificados,INVESTE,1
+Outros / Não Classificados,INVIDIA,1
+Outros / Não Classificados,IOTS,1
+Outros / Não Classificados,IPD,1
+Outros / Não Classificados,IPO,1
+Outros / Não Classificados,IPT,1
+Outros / Não Classificados,IPTECS,1
+Outros / Não Classificados,ISA,1
+Outros / Não Classificados,ISO,1
+Outros / Não Classificados,ISO 5,1
+Outros / Não Classificados,ISQUARE,1
+Outros / Não Classificados,ISRAEL,1
+Outros / Não Classificados,ISRAEL GURATI,1
+Outros / Não Classificados,ITÁLIA,1
+Outros / Não Classificados,JABUTICABA,1
+Outros / Não Classificados,JACI,1
+Outros / Não Classificados,JAILBREAKS,1
+Outros / Não Classificados,JOINT UNDERTAKING,1
+Outros / Não Classificados,JULIANA,1
+Outros / Não Classificados,JUNDIAÍ,1
+Outros / Não Classificados,JUPITER,1
+Outros / Não Classificados,KARINA,1
+Outros / Não Classificados,KARINE,1
+Outros / Não Classificados,KAYAN,1
+Outros / Não Classificados,KEYSEATS,1
+Outros / Não Classificados,KIMI,1
+Outros / Não Classificados,KIT HUG,1
+Outros / Não Classificados,KLEBSCHELLE,1
+Outros / Não Classificados,KOBEL,1
+Outros / Não Classificados,KPMG,1
+Outros / Não Classificados,L LLM,1
+Outros / Não Classificados,LA LATINO AMÉRICA,1
+Outros / Não Classificados,LABORATÓRIO INOVASUL DIGITAL,1
+Outros / Não Classificados,LACPEC,1
+Outros / Não Classificados,LANCET,1
+Outros / Não Classificados,LANDSAT,1
+Outros / Não Classificados,LARGE CLIMATE MODELS,1
+Outros / Não Classificados,LCM,1
+Outros / Não Classificados,LCMS,1
+Outros / Não Classificados,LCR,1
+Outros / Não Classificados,LEAN MANUFACTURING,1
+Outros / Não Classificados,LEI DAS TICS,1
+Outros / Não Classificados,LEI DE PROTEÇÃO DE DADOS,1
+Outros / Não Classificados,LEI DO POLO DE INOVAÇÃO E DESENVOLVIMENTO SUSTENTÁVEL,1
+Outros / Não Classificados,LEI GERAL DE TELECOMUNICAÇÕES,1
+Outros / Não Classificados,LEO DA SEMANTICS,1
+Outros / Não Classificados,LETITIA MADE IN BRAZIL,1
+Outros / Não Classificados,LGPD,1
+Outros / Não Classificados,LIDERADO,1
+Outros / Não Classificados,LIGHT,1
+Outros / Não Classificados,LIGÉRIA,1
+Outros / Não Classificados,LIMPAK,1
+Outros / Não Classificados,LINKEDIN INCOGNIA,1
+Outros / Não Classificados,LISP,1
+Outros / Não Classificados,LLA.A,1
+Outros / Não Classificados,LLM FUNDACIONAL,1
+Outros / Não Classificados,LLM RESPONDER,1
+Outros / Não Classificados,LLM-BRASUCA,1
+Outros / Não Classificados,LMS,1
+Outros / Não Classificados,LNLS,1
+Outros / Não Classificados,LNMS,1
+Outros / Não Classificados,LOGÍSTICA,1
+Outros / Não Classificados,LONDRINA,1
+Outros / Não Classificados,LOVO,1
+Outros / Não Classificados,LPU,1
+Outros / Não Classificados,LÍQUIDO DE GÁS,1
+Outros / Não Classificados,M-WEB,1
+Outros / Não Classificados,MACEIÓ,1
+Outros / Não Classificados,MAIA,1
+Outros / Não Classificados,MAIS INOVAÇÃO TECNOLOGIAS DIGITAIS,1
+Outros / Não Classificados,MAMED,1
+Outros / Não Classificados,MANDIETA,1
+Outros / Não Classificados,MANHATTAN,1
+Outros / Não Classificados,MANO,1
+Outros / Não Classificados,MAPA DO BRASIL,1
+Outros / Não Classificados,MARINGÁ,1
+Outros / Não Classificados,MARKETING DA ELEA DATA CENTER MATHEUS PIERRE,1
+Outros / Não Classificados,MARKETPLACE BOM,1
+Outros / Não Classificados,MARROCOS,1
+Outros / Não Classificados,MASS GENERAL,1
+Outros / Não Classificados,MASTERCARD,1
+Outros / Não Classificados,MATO GROSSO,1
+Outros / Não Classificados,MATO GROSSO DO SUL,1
+Outros / Não Classificados,MATRIX,1
+Outros / Não Classificados,MAVERINO,1
+Outros / Não Classificados,MAYO,1
+Outros / Não Classificados,MCD,1
+Outros / Não Classificados,MCDI MUITO,1
+Outros / Não Classificados,MCKINSEY,1
+Outros / Não Classificados,MCTI-FAPESP,1
+Outros / Não Classificados,MEDINA,1
+Outros / Não Classificados,MENDIETA,1
+Outros / Não Classificados,MENINAS,1
+Outros / Não Classificados,MENINAS STEM,1
+Outros / Não Classificados,MET,1
+Outros / Não Classificados,MICROSOFT TEAMS,1
+Outros / Não Classificados,MICROWATT,1
+Outros / Não Classificados,MINHAFNEP,1
+Outros / Não Classificados,MINISTRA,1
+Outros / Não Classificados,MINISTÉRIO DA EDUCAÇÃO COMUNICAÇÕES,1
+Outros / Não Classificados,MINISTÉRIO DA ENERGIA,1
+Outros / Não Classificados,MINISTÉRIO DA GESTÃO,1
+Outros / Não Classificados,MINISTÉRIO DA GESTÃO E INOVAÇÃO,1
+Outros / Não Classificados,MINISTÉRIO DA JUSTIÇA,1
+Outros / Não Classificados,MINISTÉRIO DAS COMUNICAÇÕES,1
+Outros / Não Classificados,MINISTÉRIO DE GESTÃO DA INOVAÇÃO,1
+Outros / Não Classificados,MINISTÉRIO DO TRABALHO,1
+Outros / Não Classificados,MINISTÉRIO DO WAFER LEVEL PACKAGING,1
+Outros / Não Classificados,MINISTÉRIO DOS ESPORTES,1
+Outros / Não Classificados,MIT REP,1
+Outros / Não Classificados,MIT TECH REPORT,1
+Outros / Não Classificados,MITRIP PARANÁ,1
+Outros / Não Classificados,MIX OF EXPERTS,1
+Outros / Não Classificados,MOBILE WORLD CONFERENCE,1
+Outros / Não Classificados,MOOSE,1
+Outros / Não Classificados,MORIADO,1
+Outros / Não Classificados,MOTOROLA,1
+Outros / Não Classificados,MOU,1
+Outros / Não Classificados,MULTIPLICAÇÃO DE MATRIZES,1
+Outros / Não Classificados,N MAIS X.,1
+Outros / Não Classificados,NACAD,1
+Outros / Não Classificados,NAIR,1
+Outros / Não Classificados,NATIONAL IGNITION FACILITY,1
+Outros / Não Classificados,NATURA,1
+Outros / Não Classificados,NATURE,1
+Outros / Não Classificados,NDS,1
+Outros / Não Classificados,NELSON-SUMON,1
+Outros / Não Classificados,NETANYAHU,1
+Outros / Não Classificados,NETFLIX,1
+Outros / Não Classificados,NEURAL MIND IA,1
+Outros / Não Classificados,NEUROLOGIA,1
+Outros / Não Classificados,NEUROMAG,1
+Outros / Não Classificados,NEUROMIND AI,1
+Outros / Não Classificados,NEUROMIND IAI,1
+Outros / Não Classificados,NEW DEVELOPMENT BANK,1
+Outros / Não Classificados,NEXTSEED,1
+Outros / Não Classificados,NIA,1
+Outros / Não Classificados,NIMO,1
+Outros / Não Classificados,NIST,1
+Outros / Não Classificados,NLS,1
+Outros / Não Classificados,NNCC,1
+Outros / Não Classificados,NO WHATSAPP DA,1
+Outros / Não Classificados,NORDIC,1
+Outros / Não Classificados,NORUEGA,1
+Outros / Não Classificados,NOVA INDÚSTRIA BRASIL,1
+Outros / Não Classificados,NOVO PARQUE,1
+Outros / Não Classificados,NOVOS CONTORNOS,1
+Outros / Não Classificados,NPA,1
+Outros / Não Classificados,NPAD,1
+Outros / Não Classificados,NPD,1
+Outros / Não Classificados,NPUS,1
+Outros / Não Classificados,NSA,1
+Outros / Não Classificados,NSF,1
+Outros / Não Classificados,NSTTI,1
+Outros / Não Classificados,NUMERAM,1
+Outros / Não Classificados,NV100,1
+Outros / Não Classificados,NVIDIA ENTERPRISE,1
+Outros / Não Classificados,NÚCLEO DE ESTUDOS DE COMPUTAÇÃO AVANÇADA,1
+Outros / Não Classificados,NÚCLEO DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,O ADORADO,1
+Outros / Não Classificados,O DESENVOLVIMENTO DO SUPERCOMPUTADOR BRASILEIRO,1
+Outros / Não Classificados,O MEU FONE,1
+Outros / Não Classificados,O NOSSO MODELO MENOR,1
+Outros / Não Classificados,O QUE,1
+Outros / Não Classificados,O SIR MICHAEL MARMOT,1
+Outros / Não Classificados,OAS,1
+Outros / Não Classificados,OBI,1
+Outros / Não Classificados,OBSERVATÓRIO BRASILEIRO DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,OCDE,1
+Outros / Não Classificados,OCEANO,1
+Outros / Não Classificados,OCIDENTE,1
+Outros / Não Classificados,OECD,1
+Outros / Não Classificados,OEMS,1
+Outros / Não Classificados,OF CHINESE CHINESE,1
+Outros / Não Classificados,OF CHINESE CHINESE 70 OF CHINESE,1
+Outros / Não Classificados,OF THOUGHT,1
+Outros / Não Classificados,OFFICE,1
+Outros / Não Classificados,OFFSHORE TECHNOLOGY CONFERENCE,1
+Outros / Não Classificados,OFS,1
+Outros / Não Classificados,OGBON,1
+Outros / Não Classificados,OIL AND GAS,1
+Outros / Não Classificados,OLHA,1
+Outros / Não Classificados,OLHANDO,1
+Outros / Não Classificados,OLIMPÍADAS,1
+Outros / Não Classificados,OLIMPÍADAS DE MATEMÁTICA,1
+Outros / Não Classificados,OLM,1
+Outros / Não Classificados,OLÁ,1
+Outros / Não Classificados,OMNICANALIDADE,1
+Outros / Não Classificados,OPA,1
+Outros / Não Classificados,OPB,1
+Outros / Não Classificados,OPEL,1
+Outros / Não Classificados,OPEN,1
+Outros / Não Classificados,OPEN ACCESS,1
+Outros / Não Classificados,OPEN AIS,1
+Outros / Não Classificados,OPEN CLOUD,1
+Outros / Não Classificados,OPEN EURO,1
+Outros / Não Classificados,OPEN EVIDENCE,1
+Outros / Não Classificados,OPEN LAB,1
+Outros / Não Classificados,OPEN SOURCE,1
+Outros / Não Classificados,OPENCLAW,1
+Outros / Não Classificados,OPORTUNIDADES DE COOPERAÇÃO APLAUSOS APLAUSOS,1
+Outros / Não Classificados,OPRIL-SCAN,1
+Outros / Não Classificados,ORGANIZAÇÃO MUNDIAL DA SAÚDE,1
+Outros / Não Classificados,ORGANIZAÇÃO MUNDIAL DE DADOS,1
+Outros / Não Classificados,ORIENTE MÉDIO,1
+Outros / Não Classificados,ORPHE 2,1
+Outros / Não Classificados,ORQUIFLORES,1
+Outros / Não Classificados,OS PRÓXIMOS PASSOS DO SINAPED,1
+Outros / Não Classificados,OTC,1
+Outros / Não Classificados,OTIMIZANDO VAREJO,1
+Outros / Não Classificados,P-I-A-U-I.,1
+Outros / Não Classificados,PACÍFICO,1
+Outros / Não Classificados,PARAGUAI,1
+Outros / Não Classificados,PARQUE,1
+Outros / Não Classificados,PARQUE TECNOLÓGICO DA UFRJ,1
+Outros / Não Classificados,PARQUE TECNOLÓGICO DA UNICAMP,1
+Outros / Não Classificados,PARTICIPANDO,1
+Outros / Não Classificados,PASSO,1
+Outros / Não Classificados,PATAGÔNIA,1
+Outros / Não Classificados,PAULO SÉRGIO,1
+Outros / Não Classificados,PBA,1
+Outros / Não Classificados,PBI-A BRASILEIRO,1
+Outros / Não Classificados,PD ANEL,1
+Outros / Não Classificados,PDA.E...,1
+Outros / Não Classificados,PDI ANEL,1
+Outros / Não Classificados,PEBI,1
+Outros / Não Classificados,PEDME,1
+Outros / Não Classificados,PEDMEIA,1
+Outros / Não Classificados,PEGASUS,1
+Outros / Não Classificados,PEITAL,1
+Outros / Não Classificados,PERNAMBUCO CAPGEMINI,1
+Outros / Não Classificados,PERSPECTIVAS DA COMUNIDADE CIENTÍFICA,1
+Outros / Não Classificados,PERSPECTIVAS EUROPEIAS,1
+Outros / Não Classificados,PETROBRAS TECNOLOGIA,1
+Outros / Não Classificados,PETROFLOPS,1
+Outros / Não Classificados,PETRONIMO,1
+Outros / Não Classificados,PEXISA,1
+Outros / Não Classificados,PIAUÍ TRANSFORMAÇÃO DIGITAL,1
+Outros / Não Classificados,PICOWATT,1
+Outros / Não Classificados,PILHA BRASILEIRA,1
+Outros / Não Classificados,PILI,1
+Outros / Não Classificados,PITEC,1
+Outros / Não Classificados,PITS,1
+Outros / Não Classificados,PL DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,PLANETÁRIO DE BRASÍLIA,1
+Outros / Não Classificados,PLANO BRASILEIRO DE IA,1
+Outros / Não Classificados,PLANO BRASILEIRO DE SOBERANIA NACIONAL,1
+Outros / Não Classificados,PLAYGROUND DA BOSCH,1
+Outros / Não Classificados,PLS,1
+Outros / Não Classificados,PNLD,1
+Outros / Não Classificados,POCKET FAB,1
+Outros / Não Classificados,PODIA,1
+Outros / Não Classificados,POLO DE SEMICOM,1
+Outros / Não Classificados,POLÍTICAS DE CIÊNCIA TECNOLOGIA E INOVAÇÃO DIGITAL DO MCTI,1
+Outros / Não Classificados,PONTE DE CIÊNCIA-MERCADO,1
+Outros / Não Classificados,PORQUE,1
+Outros / Não Classificados,PORTO,1
+Outros / Não Classificados,PORTO DE SANTOS,1
+Outros / Não Classificados,PORTUGAL,1
+Outros / Não Classificados,PQD,1
+Outros / Não Classificados,PRECEDAM,1
+Outros / Não Classificados,PREFEITURA,1
+Outros / Não Classificados,PREFEITURA DE BELO HORIZONTE,1
+Outros / Não Classificados,PREFEITURA DE RECIFE,1
+Outros / Não Classificados,PREVISÃO DE EVENTOS CLIMÁTICOS EXTREMOS,1
+Outros / Não Classificados,PRIMEIRA GUERRA FRIA,1
+Outros / Não Classificados,PRIMEIRO,1
+Outros / Não Classificados,PRIO-SCAN,1
+Outros / Não Classificados,PROAL,1
+Outros / Não Classificados,PRODUÇÃO.A,1
+Outros / Não Classificados,PROFESSORES IMPACTADOS,1
+Outros / Não Classificados,PROGRAMA 11-A BRASIL,1
+Outros / Não Classificados,PROGRAMA ESPACIAL AMERICANO,1
+Outros / Não Classificados,PROGRAMA IDEA TERRA BRASIL,1
+Outros / Não Classificados,PROGRAMA IDEIA TERRA BRASIL,1
+Outros / Não Classificados,PROGRAMA NACIONAL DE ALTO DESEMPENHO,1
+Outros / Não Classificados,PROGRAMA NACIONAL DE IMUNIZAÇÃO,1
+Outros / Não Classificados,PROGRAMA NACIONAL DE LIVRO DIDÁTICO,1
+Outros / Não Classificados,PROJECT ORIENTED,1
+Outros / Não Classificados,PROLOG,1
+Outros / Não Classificados,PRONTOS,1
+Outros / Não Classificados,PROPONENTEEE,1
+Outros / Não Classificados,PROREITORIA DE PESQUISA,1
+Outros / Não Classificados,PRÊMIO DE PESQUISADOR DA BRASIL CONFERENCE,1
+Outros / Não Classificados,PRÊMIO INVENTOR PETROBRAS,1
+Outros / Não Classificados,PRÓ-REITORIA DE PESQUISA,1
+Outros / Não Classificados,PSI,1
+Outros / Não Classificados,PSIC,1
+Outros / Não Classificados,PTORCH,1
+Outros / Não Classificados,PUDULTOY,1
+Outros / Não Classificados,PÁTIO FERROVIÁRIO,1
+Outros / Não Classificados,QGIS,1
+Outros / Não Classificados,QIM,1
+Outros / Não Classificados,QNAI,1
+Outros / Não Classificados,QUANTIC,1
+Outros / Não Classificados,QUE A GENTE TEM INTERNAMENTE E MUITOS DELES PÚBLICOS,1
+Outros / Não Classificados,QUEIMADAS,1
+Outros / Não Classificados,QUEIRAM,1
+Outros / Não Classificados,QUEM FOI,1
+Outros / Não Classificados,R-CLONE,1
+Outros / Não Classificados,RADEON EA PRO,1
+Outros / Não Classificados,RADEON PRO,1
+Outros / Não Classificados,RAKSHIMA,1
+Outros / Não Classificados,RAMO INTERNACIONAL PARA O DESENVOLVIMENTO SUSTENTÁVEL,1
+Outros / Não Classificados,RAPID,1
+Outros / Não Classificados,RAPID DESK,1
+Outros / Não Classificados,REAL ESTATE,1
+Outros / Não Classificados,RECODE AI,1
+Outros / Não Classificados,RECONSTRUINDO O SINAPAD,1
+Outros / Não Classificados,RECORD AI,1
+Outros / Não Classificados,RECURSOS,1
+Outros / Não Classificados,RECURSOS HUMANOS,1
+Outros / Não Classificados,REDE NACIONAL DE DADOS EM SAÚDE,1
+Outros / Não Classificados,REDE NACIONAL DE ENSINO E PESQUISA,1
+Outros / Não Classificados,REDE NACIONAL DE ENSINO E PESQUISAS,1
+Outros / Não Classificados,REDE NACIONAL DE ENSINO E PESQUISAS RNP,1
+Outros / Não Classificados,REGINA,1
+Outros / Não Classificados,REGIÃO DAS GUIANAS,1
+Outros / Não Classificados,RENATINHA,1
+Outros / Não Classificados,REORIENTAÇÃO DA FORMAÇÃO E EDUCAÇÃO PERMANENTE,1
+Outros / Não Classificados,REPÚBLICA DOS ESTADOS UNIDOS,1
+Outros / Não Classificados,REPÚBLICA TCHECA,1
+Outros / Não Classificados,RETREINAR NOVOS MODELOS,1
+Outros / Não Classificados,REVOLUÇÃO INDUSTRIAL,1
+Outros / Não Classificados,RIAC,1
+Outros / Não Classificados,RIDS,1
+Outros / Não Classificados,RIO DA,1
+Outros / Não Classificados,RIO NEGRO,1
+Outros / Não Classificados,RIO PRESENÇA DA FIOCRUZ,1
+Outros / Não Classificados,RIO SOLIMÕES,1
+Outros / Não Classificados,RISC-V INTERNATIONAL,1
+Outros / Não Classificados,RISC5,1
+Outros / Não Classificados,RISK-FIED,1
+Outros / Não Classificados,ROC,1
+Outros / Não Classificados,ROCK-M,1
+Outros / Não Classificados,RODRIGO,1
+Outros / Não Classificados,ROJA,1
+Outros / Não Classificados,ROLLS-ROYCE,1
+Outros / Não Classificados,RONDI,1
+Outros / Não Classificados,RORAIMA,1
+Outros / Não Classificados,RVA128,1
+Outros / Não Classificados,RÁDIO PIÃO,1
+Outros / Não Classificados,RÚSSIA,1
+Outros / Não Classificados,SAB-A4,1
+Outros / Não Classificados,SABIA4,1
+Outros / Não Classificados,SABIAR,1
+Outros / Não Classificados,SALVADOR,1
+Outros / Não Classificados,SALÊ,1
+Outros / Não Classificados,SAM,1
+Outros / Não Classificados,SANTIAGO DO CHILE,1
+Outros / Não Classificados,SANTOS DUMONT BASE,1
+Outros / Não Classificados,SANTOS FUTEBOL CLUBE,1
+Outros / Não Classificados,SANTOS TOMÃO,1
+Outros / Não Classificados,SANTOS-MONS,1
+Outros / Não Classificados,SANTOS-MONS SECOND,1
+Outros / Não Classificados,SARS-COV,1
+Outros / Não Classificados,SARS-COV-2,1
+Outros / Não Classificados,SAÍS,1
+Outros / Não Classificados,SCREEN SAVER,1
+Outros / Não Classificados,SEBRAE,1
+Outros / Não Classificados,SECRETARIA,1
+Outros / Não Classificados,SECRETARIA DE AGRICULTURA,1
+Outros / Não Classificados,SECRETARIA DE AGRICULTURA DO DISTRITO FEDERAL,1
+Outros / Não Classificados,SECRETARIA DE COMUNICAÇÃO DA PRESIDÊNCIA DA REPÚBLICA,1
+Outros / Não Classificados,SECRETARIA DE DESENVOLVIMENTO ECONÔMICO,1
+Outros / Não Classificados,SECRETARIA DE DESENVOLVIMENTO ECONÔMICO TECNOLOGIA E INOVAÇÃO DA PREFEITURA DE CAMPINAS,1
+Outros / Não Classificados,SECRETARIA DE FAZENDA,1
+Outros / Não Classificados,SECRETARIA DE GESTÃO DO TRABALHO E EDUCAÇÃO NA SAÚDE,1
+Outros / Não Classificados,SECRETARIA DE GOVERNO DIGITAL,1
+Outros / Não Classificados,SECRETARIA DE INFORMAÇÃO E SAÚDE DIGITAL,1
+Outros / Não Classificados,SECRETARIA DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,SECRETARIA DE PATRIMÔNIO DA UNIÃO DO MGI,1
+Outros / Não Classificados,SECRETARIA DE SAÚDE,1
+Outros / Não Classificados,SECRETARIA DE SAÚDE DIGITAL,1
+Outros / Não Classificados,SECRETARIA DE TECNOLOGIA,1
+Outros / Não Classificados,SECRETARIA DE TRANSFORMAÇÃO DIGITAL,1
+Outros / Não Classificados,SECRETARIA ESPECIAL,1
+Outros / Não Classificados,SECRETARIA EXECUTIVA,1
+Outros / Não Classificados,SECRETARIA NASS,1
+Outros / Não Classificados,SECRETÁRIA DE INFORMAÇÃO,1
+Outros / Não Classificados,SECTS,1
+Outros / Não Classificados,SEGA,1
+Outros / Não Classificados,SELIC,1
+Outros / Não Classificados,SEMAD,1
+Outros / Não Classificados,SEMADEN,1
+Outros / Não Classificados,SEMANA DE A DO SERPO,1
+Outros / Não Classificados,SEMANA DE A PELO SERPO,1
+Outros / Não Classificados,SEMANA NACIONAL DE CIÊNCIA E TECNOLOGIA,1
+Outros / Não Classificados,SEMES,1
+Outros / Não Classificados,SENAPADES DE,1
+Outros / Não Classificados,SENEPEN,1
+Outros / Não Classificados,SENHORAS,1
+Outros / Não Classificados,SENIOR RESEARCH DO NIS,1
+Outros / Não Classificados,SERIES 5,1
+Outros / Não Classificados,SERP DATA PREV,1
+Outros / Não Classificados,SERRAPEC,1
+Outros / Não Classificados,SERVI SERVI,1
+Outros / Não Classificados,SERVIÇO FLORESTAL BRASILEIRO,1
+Outros / Não Classificados,SERVIÇOS,1
+Outros / Não Classificados,SESANA PAD,1
+Outros / Não Classificados,SESANA PAD IA,1
+Outros / Não Classificados,SESPROS,1
+Outros / Não Classificados,SET AT HOME,1
+Outros / Não Classificados,SETOX BOX,1
+Outros / Não Classificados,SGD,1
+Outros / Não Classificados,SGP,1
+Outros / Não Classificados,SHOCKWAVE,1
+Outros / Não Classificados,SHUNKE,1
+Outros / Não Classificados,SIBÉLIA,1
+Outros / Não Classificados,SID,1
+Outros / Não Classificados,SIDS,1
+Outros / Não Classificados,SIM,1
+Outros / Não Classificados,SIM ESSA,1
+Outros / Não Classificados,SINAM,1
+Outros / Não Classificados,SINAPAGE,1
+Outros / Não Classificados,SINAPAT,1
+Outros / Não Classificados,SINGAPURA,1
+Outros / Não Classificados,SINOP,1
+Outros / Não Classificados,SISTEMA DE INFORMAÇÃO DE MORTALIDADE,1
+Outros / Não Classificados,SISTEMA DE MEDIÇÃO E ANÁLISE DE ESCOAMENTOS VERTICAIS,1
+Outros / Não Classificados,SISTEMA DE MORTALIDADE,1
+Outros / Não Classificados,SISTEMA DE NASCIDOS VIVOS,1
+Outros / Não Classificados,SISTEMA NACIONAL DE CIÊNCIA TECNOLOGIA E INOVAÇÃO,1
+Outros / Não Classificados,SISTEMA ÚNICO DE SAÚDE,1
+Outros / Não Classificados,SITUAÇÃO E PRÓXIMOS PASSOS,1
+Outros / Não Classificados,SKYROCKET,1
+Outros / Não Classificados,SLAM,1
+Outros / Não Classificados,SMART ASSISTANT,1
+Outros / Não Classificados,SMART CITIES,1
+Outros / Não Classificados,SMART SE,1
+Outros / Não Classificados,SMARTNESS,1
+Outros / Não Classificados,SML,1
+Outros / Não Classificados,SOCIEDADE BRASILEIRA DE COMPUTAÇÃO,1
+Outros / Não Classificados,SOCIEDADE BRASILEIRA DE INTELIGÊNCIA ARTIFICIAL,1
+Outros / Não Classificados,SOFTEX,1
+Outros / Não Classificados,SOLUÇÕES DA HUAWEI,1
+Outros / Não Classificados,SOMBRA,1
+Outros / Não Classificados,SPACEX,1
+Outros / Não Classificados,SPIKE,1
+Outros / Não Classificados,SPO,1
+Outros / Não Classificados,SRF,1
+Outros / Não Classificados,STARTSE,1
+Outros / Não Classificados,STIX,1
+Outros / Não Classificados,SUBPROJETO 5,1
+Outros / Não Classificados,SUDESTE,1
+Outros / Não Classificados,SUL,1
+Outros / Não Classificados,SUNWAY,1
+Outros / Não Classificados,SUPER COMPUTADOR,1
+Outros / Não Classificados,SUPERBASE,1
+Outros / Não Classificados,SUPERCOMPUTADOR,1
+Outros / Não Classificados,SUPEROBRIGADO,1
+Outros / Não Classificados,SUS DIGITAL PROFISSIONAL,1
+Outros / Não Classificados,SUÉCIA,1
+Outros / Não Classificados,SWARM,1
+Outros / Não Classificados,SXSW,1
+Outros / Não Classificados,SYNC CONTROL,1
+Outros / Não Classificados,SÃO 25,1
+Outros / Não Classificados,SÃO JOSÉ DOS CAMPOS,1
+Outros / Não Classificados,SÃO JOÃO,1
+Outros / Não Classificados,SÍNCROTRONS,1
+Outros / Não Classificados,SÍRIO,1
+Outros / Não Classificados,T BRASIL,1
+Outros / Não Classificados,TALENTO METRÓPOLE,1
+Outros / Não Classificados,TAS,1
+Outros / Não Classificados,TEAMS,1
+Outros / Não Classificados,TEG,1
+Outros / Não Classificados,TELESAÚDE,1
+Outros / Não Classificados,TELESAÚDE BRASIL,1
+Outros / Não Classificados,TELS BAIXOS,1
+Outros / Não Classificados,TEM SANTOS DUMONT,1
+Outros / Não Classificados,TENHO,1
+Outros / Não Classificados,TENSORFLOW CORE,1
+Outros / Não Classificados,TERAMI,1
+Outros / Não Classificados,TERESINA,1
+Outros / Não Classificados,TERRA-BRASIL,1
+Outros / Não Classificados,TERRACLASS,1
+Outros / Não Classificados,TERRITÓRIO E MEIO AMBIENTE,1
+Outros / Não Classificados,TERUMI,1
+Outros / Não Classificados,THE STATE OF AI,1
+Outros / Não Classificados,THE...,1
+Outros / Não Classificados,TIER 0,1
+Outros / Não Classificados,TIER 3,1
+Outros / Não Classificados,TIGRE,1
+Outros / Não Classificados,TOSHIBA,1
+Outros / Não Classificados,TOTAL ENERGIES,1
+Outros / Não Classificados,TRANSIT,1
+Outros / Não Classificados,TRIBUNAL DE CONTAS DA UNIÃO,1
+Outros / Não Classificados,TRIBUNAL PENAL INTERNACIONAL,1
+Outros / Não Classificados,TROIA,1
+Outros / Não Classificados,TROPICS,1
+Outros / Não Classificados,TUMUCUMAC,1
+Outros / Não Classificados,TÓQUIO,1
+Outros / Não Classificados,UBB,1
+Outros / Não Classificados,UFA,1
+Outros / Não Classificados,UFBC,1
+Outros / Não Classificados,UFG,1
+Outros / Não Classificados,UFMG,1
+Outros / Não Classificados,ULTRA-AUTO-VACO,1
+Outros / Não Classificados,UM RISC-V VECTOR ENGINE,1
+Outros / Não Classificados,UND,1
+Outros / Não Classificados,UNIVERSIDADE CATÓLICA,1
+Outros / Não Classificados,UNIVERSIDADE CHILENA,1
+Outros / Não Classificados,UNIVERSIDADE DA ALAGOAS,1
+Outros / Não Classificados,UNIVERSIDADE DE ALAGOAS,1
+Outros / Não Classificados,UNIVERSIDADE DE BRASÍLIA,1
+Outros / Não Classificados,UNIVERSIDADE DE HARVARD,1
+Outros / Não Classificados,UNIVERSIDADE DE SANTA CATARINA,1
+Outros / Não Classificados,UNIVERSIDADE DO TEXAS,1
+Outros / Não Classificados,UNIVERSIDADE ESTADUAL,1
+Outros / Não Classificados,UNIVERSIDADE ESTADUAL DE CAMPINAS,1
+Outros / Não Classificados,UNIVERSIDADE FEDERAL DE ALAGOAS,1
+Outros / Não Classificados,UNIVERSIDADE FEDERAL DE SÃO PAULO,1
+Outros / Não Classificados,UNIVERSIDADE FEDERAL DO ALAGOAS,1
+Outros / Não Classificados,UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL,1
+Outros / Não Classificados,UNIVERSIDADE PÚBLICA BRASILEIRA,1
+Outros / Não Classificados,UNIVERSIDADE RURAL,1
+Outros / Não Classificados,UPB,1
+Outros / Não Classificados,UPE,1
+Outros / Não Classificados,UPS,1
+Outros / Não Classificados,USINA DE TANQUINHO,1
+Outros / Não Classificados,USUÁRIO B,1
+Outros / Não Classificados,V100,1
+Outros / Não Classificados,VAI SER TODA A CONCENTRAÇÃO,1
+Outros / Não Classificados,VALDUR,1
+Outros / Não Classificados,VALE DA MOSTRA TECNOLÓGICO,1
+Outros / Não Classificados,VEJA,1
+Outros / Não Classificados,VEM,1
+Outros / Não Classificados,VEM CÁ,1
+Outros / Não Classificados,VIANA,1
+Outros / Não Classificados,VIANNA,1
+Outros / Não Classificados,VIBE CODING,1
+Outros / Não Classificados,VIRAR,1
+Outros / Não Classificados,VISA,1
+Outros / Não Classificados,VOLVO,1
+Outros / Não Classificados,VW BRASIL,1
+Outros / Não Classificados,WAFERS DE UMA,1
+Outros / Não Classificados,WAZE,1
+Outros / Não Classificados,WCTI,1
+Outros / Não Classificados,WHY YOU DONT DIE BECAUSE I CHOSE TO,1
+Outros / Não Classificados,WIDE LAB,1
+Outros / Não Classificados,WILTON,1
+Outros / Não Classificados,WINDOWS,1
+Outros / Não Classificados,WMO,1
+Outros / Não Classificados,WORKSHOP FORTALECENDO O ECOSISTEMA RISC-V,1
+Outros / Não Classificados,X-ROAD,1
+Outros / Não Classificados,X-VIA,1
+Outros / Não Classificados,XEZÉM,1
+Outros / Não Classificados,XSW,1
+Outros / Não Classificados,XYZ,1
+Outros / Não Classificados,YARMULKE AGENTS,1
+Outros / Não Classificados,YOLO,1
+Outros / Não Classificados,ZILIA,1
+Outros / Não Classificados,ZT SYSTEM,1
+Outros / Não Classificados,ZURICH,1
+Outros / Não Classificados,ÁFRICA,1
+Outros / Não Classificados,ÁREA DE TECNOLOGIA,1
+Outros / Não Classificados,ÁSIA,1
+Outros / Não Classificados,ÁUSTRIA,1
+Outros / Não Classificados,ÍNDICE LATINO-AMERICANO DE INTELIGÊNCIA ARTIFICIAL,1
+Verticais de Aplicação (Mercado),PETROBRAS,50
+Verticais de Aplicação (Mercado),IFOOD,45
+Verticais de Aplicação (Mercado),EMBRAER,22
+Verticais de Aplicação (Mercado),WEG,22
+Verticais de Aplicação (Mercado),CPFL,17
+Verticais de Aplicação (Mercado),MAGALU,17
+Verticais de Aplicação (Mercado),DELL,8
+Verticais de Aplicação (Mercado),SAÚDE,5
+Verticais de Aplicação (Mercado),VOLKSWAGEN,4
+Verticais de Aplicação (Mercado),SAMSUNG,3
+Verticais de Aplicação (Mercado),ORACLE,2

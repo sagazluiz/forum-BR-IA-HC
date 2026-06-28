@@ -1,0 +1,208 @@
+[0000.00s -> 0029.98s] Acesse o nosso site www.internet.com.br
+[0030.00s -> 0059.98s] E aí
+[0060.00s -> 0089.98s] E aí
+[0120.00s -> 0149.98s] E aí
+[0150.00s -> 0180.00s] 
+[0180.00s -> 0210.00s] 
+[0210.00s -> 0240.00s] 
+[0240.00s -> 0270.00s] 
+[0270.00s -> 0300.00s] 
+[0300.00s -> 0330.00s] 
+[0330.00s -> 0360.00s] 
+[0360.00s -> 0365.44s] de alto desempenho e as infraestruturas digitais avançadas deixaram de ser apenas
+[0365.44s -> 0371.88s] fronteiras tecnológicas e passaram a ocupar o centro das estratégias de desenvolvimento
+[0390.00s -> 0420.00s] científico em inovação aplicada integrando de forma coordenada pesquisa infra estrut
+[0420.00s -> 0426.34s] por meio de iniciativas estruturantes como Plano Brasileiro de Inteligência Artificial,
+[0450.00s -> 0480.00s] como base essencial para viabilizar aplicações avançadas de IA tanto
+[0480.00s -> 0483.94s] e da computação avançada no país.
+[0483.94s -> 0513.94s] Ao longo desse encontro,
+[0513.94s -> 0523.94s] CERPRO, da Rede Nacional de Ensino e Pesquisa, RNP, do Laboratório Nacional de Computação Científica, LNCC,
+[0524.48s -> 0532.92s] e do Ministério da Ciência, Tecnologia e Inovação, MCTI, e busca produzir conhecimento estratégico,
+[0533.38s -> 0542.22s] promover cooperação e apoiar com evidências qualificadas o desenvolvimento sustentável e inovador do país.
+[0542.22s -> 0546.26s] Muito obrigado e um excelente evento a todos.
+[0572.22s -> 0580.84s] Adriana Flosi, secretária de desenvolvimento econômico, tecnologia e inovação de Campinas.
+[0602.22s -> 0630.86s] Muito bem.
+[0630.86s -> 0639.82s] Neste momento, então, passamos a palavra a José Bertuzzo, superintendente do Instituto de Pesquisa Eldorado.
+[0660.86s -> 0669.52s] a confiança de hospedar esse fórum tão importante aqui na nossa instituição.
+[0690.86s -> 0699.36s] estudada e que a gente possa de uma forma de muita sabedoria focar os esforços e
+[0720.86s -> 0721.42s] 
+[0750.86s -> 0756.10s] de tal forma que a gente consiga estar surfando essa onda da maneira mais adequada.
+[0756.74s -> 0760.98s] Existe um desafio muito grande do ponto de vista de formação de mão de obra,
+[0761.92s -> 0765.76s] de talentos também, na parte de infraestrutura tecnológica,
+[0765.94s -> 0770.60s] precisa ser muito bem pensado e o investimento precisa vir na hora certa.
+[0771.90s -> 0775.44s] Existe uma preocupação muito grande também com a parte de soberania.
+[0775.44s -> 0785.22s] essa tecnologia tem um potencial muito grande de acrescentar ou aumentar ainda mais as diferenças entre as nações.
+[0786.30s -> 0792.62s] Então, assim como tem para aqueles que puderem fazer as escolhas certas e apropriadas, diminuir isso aí.
+[0792.72s -> 0797.50s] Então, é uma oportunidade de ouro que acho que o Brasil tem, uma população grande, diversificada,
+[0797.50s -> 0800.34s] com aspectos culturais bastante interessantes
+[0857.50s -> 0859.60s] mais frio que o normal, mas espero
+[0887.50s -> 0890.18s] Ministério da Ciência, Tecnologia e Inovação.
+[0917.50s -> 0924.00s] A gente também está discutindo, e isso vai ser um processo bastante intenso nos próximos períodos,
+[0947.50s -> 0950.80s] capacidade que a sociedade consiga perceber.
+[0978.20s -> 0981.58s] Lógico, a gente vai ter um desafio, aqui está nas conversas que a gente tem,
+[0981.58s -> 0987.58s] de pensar um pouco mais profundamente qual é o papel de cada instituição do Brasil nessa rede.
+[0988.44s -> 0991.78s] Mas o que a gente percebe é que nós temos muita capacidade.
+[0992.36s -> 0995.98s] E a grande questão é que essas capacidades ainda estão pulverizadas,
+[0996.20s -> 0998.74s] ainda não trabalham sobre uma mesma diretriz.
+[0999.08s -> 1004.46s] E a gente tem o desafio de construir uma mesma visão de futuro para esse sistema.
+[1004.98s -> 1008.44s] Bom, várias coisas têm sido feitas nos últimos meses,
+[1008.56s -> 1010.28s] então esse é um processo bastante acelerado.
+[1010.28s -> 1014.56s] desde acho que setembro, agosto, fizemos um seminário
+[1040.28s -> 1070.28s] mundo a
+[1070.28s -> 1073.88s] da nova portaria, então muitos já estão em processo de adesão.
+[1073.88s -> 1077.82s] vamos ter o lançamento dos processos de aquisição dos novos supercomputadores,
+[1077.82s -> 1107.82s] sejam os T
+[1107.82s -> 1137.82s] da pilha
+[1137.82s -> 1143.14s] Muito obrigado ao André Rafael Costa e Silva.
+[1197.82s -> 1227.82s] 
+[1227.82s -> 1230.66s] colocando que é...
+[1230.66s -> 1232.02s] Consegui.
+[1232.70s -> 1234.20s] O que eles estão dizendo?
+[1234.72s -> 1239.66s] Ele é revolucionário, porque isso aqui é o projeto da bomba atômica americana,
+[1240.00s -> 1242.02s] isso aqui é o projeto Apolo.
+[1242.76s -> 1249.14s] E eles estão considerando esse terceiro projeto como o terceiro grande projeto.
+[1250.30s -> 1252.26s] E o que é, em última análise?
+[1252.92s -> 1255.86s] É investir e ir para a ciência.
+[1255.86s -> 1261.04s] Está aqui nos slides, eu não tenho tempo para entrar, por isso que eu digo, seria hora.
+[1261.26s -> 1265.88s] Mas assim, eu vou mostrar para vocês o próximo slide.
+[1266.00s -> 1268.32s] Quer dizer, eles vão botar Yana em tudo.
+[1269.38s -> 1276.22s] Eu vou mostrar o que o laboratório de argônio, que é do Rick Stevens, se chama Genesis Mission.
+[1276.60s -> 1278.66s] Entra no Google que vocês vão ver.
+[1281.20s -> 1282.76s] Como eu não tenho tempo, tenho que ir.
+[1282.76s -> 1312.76s] então o que ele isso aqui é só o que o argoni vai fazer nesse gen
+[1312.76s -> 1315.80s] novas ligas, novos materiais.
+[1316.32s -> 1321.44s] Então, ele roda e vai encontrar novas propriedades.
+[1322.18s -> 1326.24s] Então, a IA vai começar a desenvolver novos materiais.
+[1326.78s -> 1331.14s] Outra coisa, eles vão botar a IA para desenvolver novos remédios.
+[1332.56s -> 1335.94s] Eles vão, etc., etc., roda ali, etc., mais e tal.
+[1336.38s -> 1339.92s] Então, isso aí é verdadeiramente disruptivo.
+[1339.92s -> 1341.56s] Isso aqui é verdadeiramente.
+[1341.56s -> 1345.70s] quer dizer, usar IA para a ciência, na verdade, para a ciência,
+[1345.84s -> 1349.86s] quer dizer, se você faz isso aí, você vai ter um poder lá no final,
+[1350.16s -> 1353.40s] porque você vai ter novos materiais, novos equipamentos,
+[1353.60s -> 1359.08s] eles mostram aqui o controle nuclear, o controle disso aqui.
+[1359.64s -> 1363.60s] Então, é bastante impactante isso aqui,
+[1363.78s -> 1365.50s] todo mundo ficou bastante surpreso,
+[1365.80s -> 1368.78s] a gente já sabia que tinha isso, mas não sabia do poder disso aí.
+[1368.78s -> 1374.70s] E eu termino, então, com esse slide lá, com a capela assistida aqui, de Michelangelo,
+[1375.16s -> 1378.18s] e da simbiose entre HPC e IA.
+[1378.30s -> 1383.28s] Quer dizer, HPC tem que trabalhar junto e tudo, que é isso, e assim nós vamos para a frente.
+[1383.50s -> 1385.52s] Ciências sem fronteiras. É isso aí.
+[1385.92s -> 1386.94s] Obrigado, gente. Valeu.
+[1392.22s -> 1393.44s] Obrigado, professor Navô.
+[1393.44s -> 1395.68s] vou convidar o professor Altigrã
+[1395.68s -> 1397.96s] pela Sociedade Brasileira de Computação
+[1397.96s -> 1398.82s] para suas palavras.
+[1427.96s -> 1433.00s] computação também nome é o tigrã cidade da silva professor de computação da
+[1433.00s -> 1441.56s] ufama universidade federal do amazonas e membro do conselho é da sbc a a minha
+[1441.56s -> 1445.96s] minha fala aqui vai ser bastante em cima desse plano de inteligência artificial
+[1445.96s -> 1451.48s] da sbc que vocês vão ver que não vou falar nenhuma novidade no prêmio aqui
+[1451.48s -> 1453.72s] desse painel, nas falas que a gente viu.
+[1454.02s -> 1458.44s] O que eu vou falar aqui, na verdade, já foi falado.
+[1459.04s -> 1463.14s] Então, basicamente, eu vou repetir o compromisso da SBC
+[1463.14s -> 1465.78s] com várias questões importantes que já foram faladas aqui.
+[1466.30s -> 1468.74s] Mas só lembrar que esse plano aqui é de 2024,
+[1469.02s -> 1470.04s] ele é do começo de 2024.
+[1470.40s -> 1473.94s] Então, não é de agora que a gente está pensando essas coisas na SBC.
+[1475.24s -> 1478.48s] Então, só para deixar claro, a SBC é a Associação de Beleza de Computação,
+[1478.48s -> 1481.54s] sociedade científica institucional,
+[1481.68s -> 1483.90s] misturamente ampla, distribuída nacionalmente.
+[1484.94s -> 1488.26s] A gente trabalha bastante na formação, na pesquisa
+[1488.26s -> 1490.66s] e na articulação da comunidade de computação no país.
+[1491.82s -> 1493.44s] Especificamente no caso de IA,
+[1493.72s -> 1496.86s] a gente tem a Comissão Especial de IA
+[1496.86s -> 1499.42s] e o evento Brasis,
+[1499.80s -> 1501.92s] que é uma das principais expiações,
+[1502.02s -> 1504.08s] está na 36ª edição agora, em 2026.
+[1505.44s -> 1507.96s] Tradicionalmente, a gente tem tido mil inscritos
+[1507.96s -> 1510.50s] nesse evento.
+[1511.30s -> 1512.40s] Então, a gente,
+[1512.58s -> 1514.62s] a SBC tem oito militantes associados,
+[1514.76s -> 1516.36s] 38 associados institucionais,
+[1517.40s -> 1519.48s] 232 representações institucionais,
+[1519.56s -> 1520.64s] várias instituições representadas
+[1520.64s -> 1522.04s] e 25 secretarias regionais
+[1522.04s -> 1524.58s] separadas pelo Brasil inteiro, só para dar uma ideia do que é
+[1524.58s -> 1526.16s] a SBC e o alcance.
+[1526.70s -> 1527.78s] E a gente não
+[1527.78s -> 1530.60s] representando esse povo todo que está envolvido
+[1530.60s -> 1532.14s] com a SBC, a gente preparou
+[1532.14s -> 1534.70s] esse plano de entendimento artificial da SBC.
+[1535.38s -> 1536.28s] Tem esse livrinho aqui.
+[1537.26s -> 1538.18s] Esses são os autores.
+[1538.18s -> 1542.34s] Eu destaquei ali a professora Teresa Ludernick, que foi falada aqui mais antes.
+[1542.62s -> 1545.70s] É uma das autoras e, na verdade, coordenou esse trabalho.
+[1546.66s -> 1547.96s] Por que a gente preparou esse plano?
+[1548.60s -> 1552.22s] A gente já, em 2023, esse plano saiu em 2024,
+[1552.82s -> 1555.94s] a gente reconheceu que a IA deixou de ser somente um tema de fronteira científica
+[1555.94s -> 1559.10s] e passou para um lugar estratégico para o desenvolvimento econômico e científico
+[1559.10s -> 1561.04s] do pessoal do país, como já foi falado aqui várias vezes.
+[1561.78s -> 1566.08s] Então, a gente achou que seria interessante organizar um material de leitura
+[1566.08s -> 1568.52s] da comunidade científica sobre as prioridades gargadas
+[1568.52s -> 1571.00s] e direções para uma agenda de ar no Brasil.
+[1571.56s -> 1574.80s] É totalmente articulado com o PIB, tem tudo a ver,
+[1574.96s -> 1577.56s] mas é, digamos, a visão específica da SPC,
+[1577.68s -> 1579.62s] pensando na formação e na pesquisa na área.
+[1580.52s -> 1585.40s] A ideia desse trabalho é explicitar os desafios estruturais da área,
+[1585.82s -> 1589.34s] propôs de ação e defender a construção de capacidades nacionais de ar.
+[1590.08s -> 1592.12s] Então, como já foi falado aqui várias vezes,
+[1592.22s -> 1594.30s] mais do que acompanhar a agência tecnológica,
+[1594.30s -> 1596.58s] ser usuário da tecnologia, a gente gostaria de ser protagonista
+[1596.58s -> 1598.60s] nessa área. Isso, basicamente,
+[1598.68s -> 1600.24s] é o que propõe esse plano.
+[1600.32s -> 1602.24s] É um PDF online. Se vocês procurarem
+[1602.24s -> 1604.32s] plano de interdivisão da SBC,
+[1604.44s -> 1605.86s] vocês vão achar fácil
+[1605.86s -> 1608.34s] online o PDF. Dá para baixar rapidinho
+[1608.34s -> 1610.58s] da nossa biblioteca online
+[1610.58s -> 1611.14s] na Sol.
+[1613.52s -> 1614.58s] Então, a ideia,
+[1615.36s -> 1616.46s] a principal mensagem
+[1616.46s -> 1618.36s] nossa é que o Brasil precisa tratar IA
+[1618.36s -> 1620.42s] com capacidade nacional estratégica.
+[1620.50s -> 1622.48s] De novo, chovendo numa olhada aqui, o que eu já falo várias
+[1622.48s -> 1624.54s] vezes. Então, o desafio não está só em
+[1624.54s -> 1626.38s] usar ferramentas prontas ou em acompanhar a difusão
+[1626.38s -> 1628.38s] de novos ferramentas, mas em entender, desenvolver,
+[1628.48s -> 1630.66s] adaptar, aplicar e gerir
+[1630.66s -> 1632.04s] tecnologia de IA
+[1632.04s -> 1633.78s] para a sociedade brasileira. Então,
+[1634.46s -> 1636.34s] a gente gostaria de ser capaz de construir
+[1636.34s -> 1638.46s] competência nacional para responder às prioridades
+[1638.46s -> 1640.42s] científicas, econômicas e sociais do país.
+[1642.20s -> 1644.36s] O que está em risco? Também já foi falado
+[1644.36s -> 1646.38s] aqui várias vezes, isso vai ter
+[1646.38s -> 1648.48s] efeito direto sobre a competitividade, sobre autonomia
+[1648.48s -> 1650.62s] científica e tecnológica, a parceria de orientar
+[1650.62s -> 1655.38s] IA para propriedades nacionais, sobre a definição de uso de critérios e aplicações, então, muito importante.
+[1656.38s -> 1661.12s] Quando a gente escreveu esse documento, lá em 2024, essa perspectiva que o professor Navor acabou de trazer
+[1661.12s -> 1669.48s] sobre a IA como um mecanismo para alavancar a pesquisa científica, ela era muito nascente,
+[1669.48s -> 1675.62s] mas eu acho que, para falar a verdade, isso talvez seja a coisa mais importante para a gente prestar atenção nesse momento.
+[1675.62s -> 1684.00s] Então, só para sublinhar aqui o que o professor falou, a gente tem discutido isso bastante na SBC e também na Academia Brasileira de Ciências,
+[1684.32s -> 1689.68s] um tema que está chegando muito, onde a gente realmente precisa prestar atenção nesse tipo de coisa.
+[1690.16s -> 1702.10s] E é talvez o que vai nos trazer uma certa maneira de alavancar a nossa ciência.
+[1702.80s -> 1704.96s] Porque, com isso, você reduz, por exemplo,
+[1705.10s -> 1707.80s] muito a dependência de mão de obra
+[1707.80s -> 1714.72s] ou de capacidade formada de RH da pesquisa.
+[1714.88s -> 1717.20s] Você não consegue fazer muita coisa com essas ferramentas.
+[1717.36s -> 1717.92s] Então, para chamar a atenção,
+[1718.56s -> 1719.28s] eu acho, na minha opinião,
+[1719.32s -> 1720.46s] a gente tem que prestar muita atenção nisso.
+[1721.98s -> 1724.34s] As principais RHs do Brasil, cinco frentes.
+[1725.20s -> 1726.86s] Pessoas, então, tem que informar a gente.
+[1727.80s -> 1731.08s] Pesquisa, a gente tem que fazer pesquisa, desenvolvimento e inovação.
+[1731.08s -> 1731.54s] transformação do conhecimento, inovação em,
+[1761.08s -> 1762.68s] coisas, por exemplo, como o PIB.
+[1765.46s -> 1767.50s] Então, a proposta tem cinco eixos,
+[1767.56s -> 1769.46s] formação de RH, pesquisa, desenvolvimento e inovação,
+[1769.56s -> 1771.60s] empresas brasileiras, ética e a ética
+[1771.60s -> 1773.08s] socialmente responsável
+[1773.08s -> 1775.86s] e ecossistema transversal, juntando essas coisas todas.
+[1775.96s -> 1776.70s] A ideia central
+[1776.70s -> 1779.70s] é que a IA no Brasil depende menos de ações isoladas
+[1779.70s -> 1781.40s] e mais da construção de capacidades complementares,
+[1781.50s -> 1783.88s] capacidades de formação, produção científica,
+[1783.94s -> 1785.16s] inovação, governança, impacto.
+[1787.32s -> 1788.90s] O que a gente precisa fazer
+[1788.90s -> 1790.92s] agora, já terminando aqui,
+[1791.08s -> 1792.08s] ,,,,,,,,,,,,,,,,,,,,,
