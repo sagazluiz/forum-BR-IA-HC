@@ -347,18 +347,4 @@ Limitações importantes:
 - Exportar um dataset final documentado para uso em RAG.
 - Criar notebooks ou dashboards interativos para exploração das entidades, temas e atritos.
 
-## Leitura para Texto no Medium
 
-Este projeto pode ser narrado como um estudo de caso sobre transformar vídeo longo em inteligência analítica:
-
-1. Coleta dos vídeos públicos e extração dos áudios.
-2. Testes de recorte para calibrar estabilidade do Whisper.
-3. Transcrição dos quatro dias com salvaguardas contra loops e alucinações.
-4. Construção de uma camada textual analisável.
-5. Medição de qualidade intrínseca do corpus.
-6. Extração de temas, entidades e relações.
-7. Curadoria da cauda longa de entidades técnicas e institucionais.
-8. Classificação de gargalos com uma LLM local.
-9. Geração de um sumário executivo como artefato final de conhecimento.
-
-A tese técnica que emerge do pipeline é que transcrição não é o produto final. Ela é a matéria-prima. O valor aparece quando o texto bruto passa por camadas sucessivas de validação, normalização, extração, curadoria e síntese.
